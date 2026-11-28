@@ -1,0 +1,17 @@
+noErrors scan — project 22 PLX Token (TON Jetton)
+agent: hermes (General Manager)
+date: 2026-11-28 13:44 WIB
+workspace: /home/dev/plx-token (git master, HEAD b60b092, remote phalanx-foundation/plx-token)
+
+RESULT: PASS — all gates green locally
+
+1) Workspace access: OK — repo found at /home/dev/plx-token, all key dirs present (contracts/ wrappers/ scripts/ tests/ metadata/ .github/workflows/)
+2) CI workflow: OK — .github/workflows/contracts.yml exists; triggers on push+PR to master; steps: read pinned Acton 1.1.0 -> build -> check -> fmt --check (blocking) -> test
+3) Build: OK — acton build exit 0 (all contracts compile, 41.9ms)
+4) Tests: OK — acton test: 185 passed in 21 files, 0 failures (exit 0)
+   + lint: acton check exit 0
+   + format: acton fmt --check 'All files are properly formatted' exit 0
+5) TEP-74 metadata: OK — metadata/phalanx-metadata.json valid (name=Phalanx, symbol=PLX, decimals=9, image=https://plx.foundation/plx-logo.png -> HTTP 200); logo.png + logo-512.png present, valid PNG signatures
+6) Full local pipeline (CI equivalent): PASS — build + fmt --check + check + test all exit 0
+
+ACTOR_NOTES: previous 'workspace tidak ditemukan' issue resolved — the repo is at /home/dev/plx-token (also mirrored at /home/dev/projects/plx-token, both on master @ b60b092).
