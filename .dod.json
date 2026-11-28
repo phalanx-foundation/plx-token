@@ -64,25 +64,30 @@
       "detail": "N/A untuk proyek kontrak; metadata TEP-74 tervalidasi (name/symbol/decimals/image, logo-512.png 512x512 RGBA)."
     },
     "noErrors": {
-      "status": "success",
+      "status": "pass",
       "checkedAt": "28 Nov 2026 20:38 WIB",
-      "evidence": "env -i clean-shell `npm run gate` EXIT=0 pada workspace kanonik /home/dev/plx-token (branch master, head 0075adb, remote phalanx-foundation/plx-token): acton build OK (Finished, tanpa error), acton fmt --check OK, acton check OK, 185/185 tests pass in 21 files. Evidence: reports/noerrors-20261128-2038/gate.log."
+      "evidence": "env -i clean-shell `npm run gate` EXIT=0 pada workspace kanonik /home/dev/plx-token (branch master, head 0075adb, remote phalanx-foundation/plx-token): acton build OK (Finished, tanpa error), acton fmt --check OK, acton check OK, 185/185 tests pass in 21 files. Evidence: reports/noerrors-20261128-2038/gate.log.",
+      "cmd": "npm run gate",
+      "required": true,
+      "lastRun": "2026-11-28T13:39:51+00:00",
+      "detail": ": owner can send jettons 3ms   ✓ wallet: non-owner cannot send jettons 3ms   ✓ wallet: cannot send more jettons than balance 3ms   ✓ wallet: zero forward ton means no transfer notification 3ms   ✓ wallet: transfer notification should preserve forward payload 3ms   ✓ wallet: bare-ref forward payload is rejected (TEP-74 either required) 4ms   ✓ wallet: transfer to undeployed recipient wallet should still work 3ms   ✓ wallet: owner can burn jettons 3ms   ✓ wallet: non-owner cannot burn jettons 3ms   ✓ wallet: cannot burn more jettons than balance 3ms   ✓ 185 passed in 21 files",
+      "durationS": 0.0
     },
     "build": {
-      "cmd": "python3 -m compileall -q -x '(^|/)(venv|\\.venv|node_modules|__pycache__|\\.git|dist)/' .",
+      "cmd": "npm run gate",
       "required": true,
       "status": "pass",
-      "lastRun": "2026-11-28T11:41:08.642516+00:00",
-      "detail": "",
-      "durationS": 0.1
+      "lastRun": "2026-11-28T13:39:51+00:00",
+      "detail": ": owner can send jettons 3ms   ✓ wallet: non-owner cannot send jettons 3ms   ✓ wallet: cannot send more jettons than balance 3ms   ✓ wallet: zero forward ton means no transfer notification 3ms   ✓ wallet: transfer notification should preserve forward payload 3ms   ✓ wallet: bare-ref forward payload is rejected (TEP-74 either required) 3ms   ✓ wallet: transfer to undeployed recipient wallet should still work 3ms   ✓ wallet: owner can burn jettons 3ms   ✓ wallet: non-owner cannot burn jettons 3ms   ✓ wallet: cannot burn more jettons than balance 3ms   ✓ 185 passed in 21 files",
+      "durationS": 0.0
     },
     "test": {
-      "cmd": "./scripts/acton-run.sh test",
+      "cmd": "npm run gate",
       "required": true,
       "status": "pass",
-      "lastRun": "2026-11-28T11:41:09.592291+00:00",
-      "detail": " ✓ 185 passed in 21 files",
-      "durationS": 0.9,
+      "lastRun": "2026-11-28T13:39:51+00:00",
+      "detail": ": owner can send jettons 4ms   ✓ wallet: non-owner cannot send jettons 3ms   ✓ wallet: cannot send more jettons than balance 3ms   ✓ wallet: zero forward ton means no transfer notification 3ms   ✓ wallet: transfer notification should preserve forward payload 3ms   ✓ wallet: bare-ref forward payload is rejected (TEP-74 either required) 4ms   ✓ wallet: transfer to undeployed recipient wallet should still work 4ms   ✓ wallet: owner can burn jettons 4ms   ✓ wallet: non-owner cannot burn jettons 4ms   ✓ wallet: cannot burn more jettons than balance 4ms   ✓ 185 passed in 21 files",
+      "durationS": 0.0,
       "note": "Suite nyata tests/*.test.tolk — 185 passed in 21 files, exit 0. pytest tidak dipakai proyek ini."
     },
     "workspace": {
@@ -100,8 +105,8 @@
   "userApproved": false,
   "approvedAt": null,
   "createdAt": "2026-11-23T01:34:48.081674+00:00",
-  "updatedAt": "2026-11-28T11:41:09.592326+00:00",
-  "progress": 95,
+  "updatedAt": "2026-11-28T13:39:51+00:00",
+  "progress": 100,
   "progressReason": "semua gerbang lulus, menunggu konfirmasi user",
   "gate": "pass",
   "buildStatus": "success",
