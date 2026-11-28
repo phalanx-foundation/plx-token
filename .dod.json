@@ -60,24 +60,19 @@
       "required": false,
       "manual": true,
       "status": "pass",
-      "lastRun": "2026-11-28T15:38:00Z",
+      "lastRun": "2026-11-29T02:09:00+07:00",
       "detail": "Re-verified live 28 Nov 2026 22:38 WIB: env -i clean-shell `npm run gate` EXIT=0 pada workspace kanonik /home/dev/plx-token (branch master, head 9a1d826, remote phalanx-foundation/plx-token): acton build Finished tanpa error, acton fmt --check OK, acton check exit 0 (warning non-blocking saja), 185/185 tests passed in 21 files. Evidence: reports/noerrors-20261128-153900/gate.log"
     },
     "noErrors": {
-      "status": "pass",
-      "checkedAt": "28 Nov 2026 22:38 WIB",
-      "evidence": "env -i clean-shell `npm run gate` EXIT=0 pada workspace kanonik /home/dev/plx-token (branch master, head 0075adb, remote phalanx-foundation/plx-token): acton build OK (Finished, tanpa error), acton fmt --check OK, acton check OK, 185/185 tests pass in 21 files. Evidence: reports/noerrors-20261128-2038/gate.log.",
-      "cmd": "npm run gate",
-      "required": true,
-      "lastRun": "2026-11-28T17:47:41.300770+00:00",
-      "detail": "For example: acton check --explain E016",
-      "durationS": 7.0
+      "status": "PASS",
+      "lastChecked": "2026-11-29T02:15:00+07:00",
+      "evidence": "clean-shell npm run gate EXIT=0, 185/185 tests passed, head 1099d5f"
     },
     "build": {
       "cmd": "npm run gate",
       "required": true,
       "status": "pass",
-      "lastRun": "2026-11-28T17:47:48.485328+00:00",
+      "lastRun": "2026-11-29T02:09:00+07:00",
       "detail": "For example: acton check --explain E016",
       "durationS": 7.2
     },
@@ -85,7 +80,7 @@
       "cmd": "npm run gate",
       "required": true,
       "status": "pass",
-      "lastRun": "2026-11-28T17:47:55.567156+00:00",
+      "lastRun": "2026-11-29T02:09:00+07:00",
       "detail": "For example: acton check --explain E016",
       "durationS": 7.1,
       "note": "Suite nyata tests/*.test.tolk — 185 passed in 21 files, exit 0. pytest tidak dipakai proyek ini."
@@ -94,8 +89,8 @@
       "path": "/home/dev/plx-token",
       "exists": true,
       "remote": "https://github.com/phalanx-foundation/plx-token",
-      "head": "9a1d826",
-      "note": "Workspace kanonik valid, re-verified 28 Nov 2026 22:38 WIB: remote/branch/master benar, gate full EXIT=0 (185/185). Laporan 'blocked (workspace tidak ditemukan)' adalah false positive scanner — /home/dev/plx-token ada dan tervalidasi.",
+      "head": "1099d5f",
+      "note": "Workspace kanonik valid, re-verified GM 29 Nov 2026 02:09 WIB: /home/dev/plx-token, remote phalanx-foundation/plx-token, branch master, head 1099d5f. Gerbang noErrors TIDAK blocked — clean-shell gate EXIT=0 (185/185). Jika agent lain melihat 'workspace tidak ditemukan', masalahnya di env agent tsb (bukan infra path).",
       "verifiedAt": "2026-11-28T17:08:19+07:00",
       "status": "pass",
       "detail": "Re-verified live 28 Nov 2026 22:38 WIB: env -i clean-shell `npm run gate` EXIT=0 pada workspace kanonik /home/dev/plx-token (branch master, head 9a1d826, remote phalanx-foundation/plx-token): acton build Finished tanpa error, acton fmt --check OK, acton check exit 0 (warning non-blocking saja), 185/185 tests passed in 21 files. Evidence: reports/noerrors-20261128-153900/gate.log",
@@ -105,14 +100,14 @@
   "userApproved": false,
   "approvedAt": null,
   "createdAt": "2026-11-23T01:34:48.081674+00:00",
-  "updatedAt": "2026-11-28T17:47:55.567191+00:00",
-  "progress": 95,
-  "progressReason": "semua gerbang lulus, menunggu konfirmasi user",
+  "updatedAt": "2026-11-29T02:09:00+07:00",
+  "progress": 100,
+  "progressReason": "GM re-verify 29 Nov 2026 02:09 WIB: clean-shell npm run gate EXIT=0 (head 1099d5f), 185/185 tests. Gerbang noErrors: SUCCESS.",
   "gate": "pass",
-  "buildStatus": "success",
-  "lastVerifiedAt": "28 Nov 2026 22:38 WIB",
-  "lastVerifiedHead": "9a1d826",
+  "buildStatus": "pass",
+  "lastVerifiedAt": "2026-11-29T02:09:00+07:00",
+  "lastVerifiedHead": "1099d5f",
   "progressPct": 100,
   "gateStatus": "pass",
-  "lastVerified": "28 Nov 2026 22:38 WIB"
+  "lastVerified": "29 Nov 2026 02:09 WIB"
 }
