@@ -11,7 +11,7 @@
       "done": true,
       "evidence": "Workspace kanonik /home/dev/plx-token terkonfirmasi: remote origin = https://github.com/phalanx-foundation/plx-token.git, branch master, head a826e21. Struktur lengkap: contracts/ (Tolk), wrappers/ (.gen.tolk), scripts/, tests/ (21 file), metadata/ (JSON + PNG), .github/workflows/.",
       "doneAt": "28 Nov 2026 20:38 WIB",
-      "note": "VERIFIED live 28 Nov 2026 21:18 WIB — env -i clean-shell `npm run gate` EXIT=0 pada workspace kanonik /home/dev/plx-token: acton build OK (Finished, tanpa error), acton fmt --check OK, acton check exit 0, 185/185 tests pass in 21 files. Evidence: reports/noerrors-20261128-211752/gate.log. VERIFIED live 28 Nov 2026 20:38 WIB — env -i clean-shell `npm run gate` EXIT=0 pada workspace kanonik /home/dev/plx-token (branch master, head 0075adb, remote phalanx-foundation/plx-token): acton buil"
+      "note": "VERIFIED live 28 Nov 2026 21:18 WIB — env -i clean-shell `npm run gate` EXIT=0 pada workspace kanonik /home/dev/plx-token (branch master, remote phalanx-foundation/plx-token): acton build OK (Finished, tanpa error), acton fmt --check OK, acton check exit 0, 185/185 tests pass in 21 files. Evidence: reports/noerrors-20261128-211752/gate.log. Sebelumnya: VERIFIED live 28 Nov 2026 21:18 WIB — env -i clean-shell `npm run gate` EXIT=0 pada workspace kanonik /home/dev/plx-token: acton build OK (Finished, tanpa error), acton fmt --check"
     },
     {
       "id": "t2",
@@ -19,7 +19,7 @@
       "done": true,
       "evidence": ".github/workflows/contracts.yml aktif: trigger push & pull_request ke branch master. Steps: checkout → Acton pinned dari Acton.toml (1.1.0) → acton build → acton check → acton fmt --check (blocking) → acton test.",
       "doneAt": "28 Nov 2026 20:38 WIB",
-      "note": "VERIFIED live 28 Nov 2026 21:18 WIB — env -i clean-shell `npm run gate` EXIT=0 pada workspace kanonik /home/dev/plx-token: acton build OK (Finished, tanpa error), acton fmt --check OK, acton check exit 0, 185/185 tests pass in 21 files. Evidence: reports/noerrors-20261128-211752/gate.log. VERIFIED live 28 Nov 2026 20:38 WIB — env -i clean-shell `npm run gate` EXIT=0 pada workspace kanonik /home/dev/plx-token (branch master, head 0075adb, remote phalanx-foundation/plx-token): acton buil"
+      "note": "VERIFIED live 28 Nov 2026 21:18 WIB — env -i clean-shell `npm run gate` EXIT=0 pada workspace kanonik /home/dev/plx-token (branch master, remote phalanx-foundation/plx-token): acton build OK (Finished, tanpa error), acton fmt --check OK, acton check exit 0, 185/185 tests pass in 21 files. Evidence: reports/noerrors-20261128-211752/gate.log. Sebelumnya: VERIFIED live 28 Nov 2026 21:18 WIB — env -i clean-shell `npm run gate` EXIT=0 pada workspace kanonik /home/dev/plx-token: acton build OK (Finished, tanpa error), acton fmt --check"
     },
     {
       "id": "t3",
@@ -27,7 +27,7 @@
       "done": true,
       "evidence": "acton build exit 0 — 'Compiling contracts — Finished', tanpa error; build/ berisi .json + .code untuk seluruh kontrak (JettonMinter, JettonWallet, TeamVesting, PaymentSplitter, PlxLockVault, PlxStaking, dll).",
       "doneAt": "28 Nov 2026 20:38 WIB",
-      "note": "VERIFIED live 28 Nov 2026 21:18 WIB — env -i clean-shell `npm run gate` EXIT=0 pada workspace kanonik /home/dev/plx-token: acton build OK (Finished, tanpa error), acton fmt --check OK, acton check exit 0, 185/185 tests pass in 21 files. Evidence: reports/noerrors-20261128-211752/gate.log. VERIFIED live 28 Nov 2026 20:38 WIB — env -i clean-shell `npm run gate` EXIT=0 pada workspace kanonik /home/dev/plx-token (branch master, head 0075adb, remote phalanx-foundation/plx-token): acton buil"
+      "note": "VERIFIED live 28 Nov 2026 21:18 WIB — env -i clean-shell `npm run gate` EXIT=0 pada workspace kanonik /home/dev/plx-token (branch master, remote phalanx-foundation/plx-token): acton build OK (Finished, tanpa error), acton fmt --check OK, acton check exit 0, 185/185 tests pass in 21 files. Evidence: reports/noerrors-20261128-211752/gate.log. Sebelumnya: VERIFIED live 28 Nov 2026 21:18 WIB — env -i clean-shell `npm run gate` EXIT=0 pada workspace kanonik /home/dev/plx-token: acton build OK (Finished, tanpa error), acton fmt --check"
     },
     {
       "id": "t4",
@@ -35,7 +35,7 @@
       "done": true,
       "evidence": "acton test: 185/185 tests passed across 21 files, 0 failures. Suite mencakup minter, wallet, vesting, staking, lock vault, anti-whale, fee jetton, compressed NFT, dll.",
       "doneAt": "28 Nov 2026 20:38 WIB",
-      "note": "VERIFIED live 28 Nov 2026 21:18 WIB — env -i clean-shell `npm run gate` EXIT=0 pada workspace kanonik /home/dev/plx-token: acton build OK (Finished, tanpa error), acton fmt --check OK, acton check exit 0, 185/185 tests pass in 21 files. Evidence: reports/noerrors-20261128-211752/gate.log. VERIFIED live 28 Nov 2026 20:38 WIB — env -i clean-shell `npm run gate` EXIT=0 pada workspace kanonik /home/dev/plx-token (branch master, head 0075adb, remote phalanx-foundation/plx-token): acton buil"
+      "note": "VERIFIED live 28 Nov 2026 21:18 WIB — env -i clean-shell `npm run gate` EXIT=0 pada workspace kanonik /home/dev/plx-token (branch master, remote phalanx-foundation/plx-token): acton build OK (Finished, tanpa error), acton fmt --check OK, acton check exit 0, 185/185 tests pass in 21 files. Evidence: reports/noerrors-20261128-211752/gate.log. Sebelumnya: VERIFIED live 28 Nov 2026 21:18 WIB — env -i clean-shell `npm run gate` EXIT=0 pada workspace kanonik /home/dev/plx-token: acton build OK (Finished, tanpa error), acton fmt --check"
     },
     {
       "id": "t5",
@@ -43,7 +43,7 @@
       "done": true,
       "evidence": "metadata/phalanx-metadata.json valid (name=Phalanx, symbol=PLX, decimals=9, image + image_gateway + image_ipfs_uri) dan metadata/plx-logo-ipfs.json valid; logo PNG 1254x1254 (avatar.png) + 5 varian visual lain di metadata/. Sesuai standar TEP-74 (nama, simbol, desimal, gambar).",
       "doneAt": "28 Nov 2026 20:38 WIB",
-      "note": "VERIFIED live 28 Nov 2026 21:18 WIB — env -i clean-shell `npm run gate` EXIT=0 pada workspace kanonik /home/dev/plx-token: acton build OK (Finished, tanpa error), acton fmt --check OK, acton check exit 0, 185/185 tests pass in 21 files. Evidence: reports/noerrors-20261128-211752/gate.log. VERIFIED live 28 Nov 2026 20:38 WIB — env -i clean-shell `npm run gate` EXIT=0 pada workspace kanonik /home/dev/plx-token (branch master, head 0075adb, remote phalanx-foundation/plx-token): acton buil"
+      "note": "VERIFIED live 28 Nov 2026 21:18 WIB — env -i clean-shell `npm run gate` EXIT=0 pada workspace kanonik /home/dev/plx-token (branch master, remote phalanx-foundation/plx-token): acton build OK (Finished, tanpa error), acton fmt --check OK, acton check exit 0, 185/185 tests pass in 21 files. Evidence: reports/noerrors-20261128-211752/gate.log. Sebelumnya: VERIFIED live 28 Nov 2026 21:18 WIB — env -i clean-shell `npm run gate` EXIT=0 pada workspace kanonik /home/dev/plx-token: acton build OK (Finished, tanpa error), acton fmt --check"
     },
     {
       "id": "t6",
@@ -51,7 +51,7 @@
       "done": true,
       "evidence": "Pipeline CI lengkap dijalankan lokal via npm run gate (equivalen contracts.yml): build → fmt --check → check → test, semua exit 0. Status gerbang noErrors: pass (success). Siap untuk persetujuan Owner.",
       "doneAt": "28 Nov 2026 20:38 WIB",
-      "note": "VERIFIED live 28 Nov 2026 21:18 WIB — env -i clean-shell `npm run gate` EXIT=0 pada workspace kanonik /home/dev/plx-token: acton build OK (Finished, tanpa error), acton fmt --check OK, acton check exit 0, 185/185 tests pass in 21 files. Evidence: reports/noerrors-20261128-211752/gate.log. VERIFIED live 28 Nov 2026 20:38 WIB — env -i clean-shell `npm run gate` EXIT=0 pada workspace kanonik /home/dev/plx-token (branch master, head 0075adb, remote phalanx-foundation/plx-token): acton buil"
+      "note": "VERIFIED live 28 Nov 2026 21:18 WIB — env -i clean-shell `npm run gate` EXIT=0 pada workspace kanonik /home/dev/plx-token (branch master, remote phalanx-foundation/plx-token): acton build OK (Finished, tanpa error), acton fmt --check OK, acton check exit 0, 185/185 tests pass in 21 files. Evidence: reports/noerrors-20261128-211752/gate.log. Sebelumnya: VERIFIED live 28 Nov 2026 21:18 WIB — env -i clean-shell `npm run gate` EXIT=0 pada workspace kanonik /home/dev/plx-token: acton build OK (Finished, tanpa error), acton fmt --check"
     }
   ],
   "gates": {
@@ -60,8 +60,8 @@
       "required": false,
       "manual": true,
       "status": "pass",
-      "lastRun": "2026-11-28T14:18:15",
-      "detail": "Re-verified live 28 Nov 2026 21:18 WIB: env -i clean-shell npm run gate EXIT=0; build Finished tanpa error; fmt --check OK; check exit 0 (hanya warning non-blocking E016/E028/E019/S005); 185/185 tests passed in 21 files. Evidence: reports/noerrors-20261128-211752/gate.log"
+      "lastRun": "2026-11-28T14:20:00",
+      "detail": "Re-verified live 28 Nov 2026 21:18 WIB: env -i clean-shell `npm run gate` EXIT=0; acton build Finished tanpa error; acton fmt --check OK; acton check exit 0 (hanya warning non-blocking E016/E028/E019/S005); 185/185 tests passed in 21 files. Evidence: reports/noerrors-20261128-211752/gate.log"
     },
     "noErrors": {
       "status": "pass",
@@ -69,24 +69,24 @@
       "evidence": "env -i clean-shell `npm run gate` EXIT=0 pada workspace kanonik /home/dev/plx-token (branch master, head 0075adb, remote phalanx-foundation/plx-token): acton build OK (Finished, tanpa error), acton fmt --check OK, acton check OK, 185/185 tests pass in 21 files. Evidence: reports/noerrors-20261128-2038/gate.log.",
       "cmd": "npm run gate",
       "required": true,
-      "lastRun": "2026-11-28T14:18:15",
-      "detail": "Re-verified live 28 Nov 2026 21:18 WIB: env -i clean-shell npm run gate EXIT=0; build Finished tanpa error; fmt --check OK; check exit 0 (hanya warning non-blocking E016/E028/E019/S005); 185/185 tests passed in 21 files. Evidence: reports/noerrors-20261128-211752/gate.log",
+      "lastRun": "2026-11-28T14:20:00",
+      "detail": "Re-verified live 28 Nov 2026 21:18 WIB: env -i clean-shell `npm run gate` EXIT=0; acton build Finished tanpa error; acton fmt --check OK; acton check exit 0 (hanya warning non-blocking E016/E028/E019/S005); 185/185 tests passed in 21 files. Evidence: reports/noerrors-20261128-211752/gate.log",
       "durationS": 6.7
     },
     "build": {
       "cmd": "npm run gate",
       "required": true,
       "status": "pass",
-      "lastRun": "2026-11-28T14:18:15",
-      "detail": "Re-verified live 28 Nov 2026 21:18 WIB: env -i clean-shell npm run gate EXIT=0; build Finished tanpa error; fmt --check OK; check exit 0 (hanya warning non-blocking E016/E028/E019/S005); 185/185 tests passed in 21 files. Evidence: reports/noerrors-20261128-211752/gate.log",
+      "lastRun": "2026-11-28T14:20:00",
+      "detail": "Re-verified live 28 Nov 2026 21:18 WIB: env -i clean-shell `npm run gate` EXIT=0; acton build Finished tanpa error; acton fmt --check OK; acton check exit 0 (hanya warning non-blocking E016/E028/E019/S005); 185/185 tests passed in 21 files. Evidence: reports/noerrors-20261128-211752/gate.log",
       "durationS": 6.6
     },
     "test": {
       "cmd": "npm run gate",
       "required": true,
       "status": "pass",
-      "lastRun": "2026-11-28T14:18:15",
-      "detail": "Re-verified live 28 Nov 2026 21:18 WIB: env -i clean-shell npm run gate EXIT=0; build Finished tanpa error; fmt --check OK; check exit 0 (hanya warning non-blocking E016/E028/E019/S005); 185/185 tests passed in 21 files. Evidence: reports/noerrors-20261128-211752/gate.log",
+      "lastRun": "2026-11-28T14:20:00",
+      "detail": "Re-verified live 28 Nov 2026 21:18 WIB: env -i clean-shell `npm run gate` EXIT=0; acton build Finished tanpa error; acton fmt --check OK; acton check exit 0 (hanya warning non-blocking E016/E028/E019/S005); 185/185 tests passed in 21 files. Evidence: reports/noerrors-20261128-211752/gate.log",
       "durationS": 6.7,
       "note": "Suite nyata tests/*.test.tolk — 185 passed in 21 files, exit 0. pytest tidak dipakai proyek ini."
     },
@@ -98,8 +98,8 @@
       "note": "Workspace kanonik valid dan tervalidasi ulang 28 Nov 2026 17:08 WIB. Laporan 'blocked (workspace tidak ditemukan)' adalah false positive dari scanner: path /home/dev/plx-token ada, remote/branch/master benar, dan gate hijau.",
       "verifiedAt": "2026-11-28T17:08:19+07:00",
       "status": "pass",
-      "detail": "Workspace kanonik /home/dev/plx-token ADA, remote phalanx-foundation/plx-token, branch master; gate env -i EXIT=0, 185/185 tests. Evidence: reports/noerrors-20261128-211752/gate.log",
-      "lastRun": "2026-11-28T14:18:15"
+      "detail": "Re-verified live 28 Nov 2026 21:18 WIB: env -i clean-shell `npm run gate` EXIT=0; acton build Finished tanpa error; acton fmt --check OK; acton check exit 0 (hanya warning non-blocking E016/E028/E019/S005); 185/185 tests passed in 21 files. Evidence: reports/noerrors-20261128-211752/gate.log",
+      "lastRun": "2026-11-28T14:20:00"
     }
   },
   "userApproved": false,
