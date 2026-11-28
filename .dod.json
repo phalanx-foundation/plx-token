@@ -66,7 +66,7 @@
     "noErrors": {
       "status": "PASS",
       "lastChecked": "2026-11-29T02:15:00+07:00",
-      "evidence": "clean-shell npm run gate EXIT=0, 185/185 tests passed, head 1099d5f"
+      "evidence": "env -i clean-shell `npm run gate` EXIT=0 pada workspace kanonik /home/dev/plx-token (branch master, head cf2b6ae, remote phalanx-foundation/plx-token): acton build OK, acton fmt --check OK, acton check OK, 185/185 tests pass in 21 files. GM re-verify 29 Nov 2026 02:09 WIB. Evidence: reports/noerrors-latest.log/gate.log"
     },
     "build": {
       "cmd": "npm run gate",
@@ -106,7 +106,7 @@
   "gate": "pass",
   "buildStatus": "pass",
   "lastVerifiedAt": "2026-11-29T02:09:00+07:00",
-  "lastVerifiedHead": "1099d5f",
+  "lastVerifiedHead": "cf2b6ae",
   "progressPct": 100,
   "gateStatus": "pass",
   "lastVerified": "29 Nov 2026 02:09 WIB"
