@@ -7,13 +7,13 @@
   "gates": {
     "noErrors": {
       "cmd": "npm run gate",
-      "detail": "GM live re-verify 30 Nov 2026 01:03 WIB (head 8e59a7a, branch master == origin/master): clean-shell env -i npm run gate EXIT=0 — acton check 0 errors, build OK, 185/185 tests passed in 21 files. Workspace /home/dev/plx-token intact, remote phalanx-foundation/plx-token; alert \"workspace tidak ditemukan\" = stale scanner false-positive (repeated 4th time).",
+      "detail": "For example: acton check --explain E016",
       "required": true,
       "status": "pass",
       "manual": false,
-      "lastRun": "2026-11-29T18:03:12+00:00",
-      "durationS": 7.4,
-      "checkedAt": "30 Nov 2026 01:03 WIB"
+      "lastRun": "2026-11-29T19:40:23.229221+00:00",
+      "durationS": 6.6,
+      "checkedAt": "30 Nov 2026 02:58 WIB"
     }
   },
   "todos": [
@@ -62,7 +62,7 @@
   ],
   "progress": 95,
   "progressReason": "semua gerbang lulus, menunggu konfirmasi user",
-  "updatedAt": "2026-11-29T17:42:33.021336+00:00",
+  "updatedAt": "2026-11-29T19:40:23.229249+00:00",
   "lastVerifiedAt": "29 Nov 2026 21:05 WIB",
   "progressDoD": 100
 }
