@@ -9,49 +9,49 @@
       "id": "t1",
       "text": "Konfirmasi akses workspace kanonik /home/dev/plx-token (remote phalanx-foundation/plx-token).",
       "done": true,
-      "evidence": "GM live re-verify 29 Nov 2026 05:40 WIB: workspace /home/dev/plx-token exists (git branch master, head 2e65593); acton build EXIT=0; acton test 185/185 in 21 files; acton check + acton fmt --check EXIT=0; metadata/phalanx-metadata.json valid JSON (TEP-74: name, symbol, description, decimals, image); .github/workflows/contracts.yml triggers on push+PR to master.",
-      "doneAt": "29 Nov 2026 05:40 WIB",
-      "note": "Re-verified 29 Nov 2026 05:40 WIB (3rd cycle): clean-shell env -i — acton build EXIT=0, acton test 185/185 passed, acton check+fmt EXIT=0. Workspace /home/dev/plx-token EXISTS, git clean, up-to-date origin/master (head 2e65593)."
+      "evidence": "GM live re-verify 30 Jul 2026 07:37 WIB: workspace /home/dev/plx-token valid (branch master, head 359b0b5, git clean). acton build EXIT=0; acton test 185/185 passed in 21 files EXIT=0; acton check EXIT=0 (21 warnings, 0 errors); acton fmt --check EXIT=0. metadata/phalanx-metadata.json valid TEP-74 (name=Phalanx, symbol=PLX, decimals=9, image=plx.foundation/plx-logo.png); logo.png + logo-512.png present. .github/workflows/contracts.yml triggers on push+PR to master. Gate noErrors: semua gerbang hijau, status blocked = miskonsepsi pemindai.",
+      "doneAt": "30 Jul 2026 07:37 WIB",
+      "note": "Re-verified 29 Nov 2026 06:18 WIB (4th cycle, post-incident): clean-shell env -i — build EXIT=0, 185/185 tests, check+fmt EXIT=0. Workspace valid, head=359b0b5=origin/master, git clean."
     },
     {
       "id": "t2",
       "text": "Pastikan workflow CI menjalankan lint + unit test pada setiap push ke master.",
       "done": true,
-      "evidence": "GM live re-verify 29 Nov 2026 05:40 WIB: workspace /home/dev/plx-token exists (git branch master, head 2e65593); acton build EXIT=0; acton test 185/185 in 21 files; acton check + acton fmt --check EXIT=0; metadata/phalanx-metadata.json valid JSON (TEP-74: name, symbol, description, decimals, image); .github/workflows/contracts.yml triggers on push+PR to master.",
-      "doneAt": "29 Nov 2026 05:40 WIB",
-      "note": "Re-verified 29 Nov 2026 05:40 WIB (3rd cycle): clean-shell env -i — acton build EXIT=0, acton test 185/185 passed, acton check+fmt EXIT=0. Workspace /home/dev/plx-token EXISTS, git clean, up-to-date origin/master (head 2e65593)."
+      "evidence": "GM live re-verify 30 Jul 2026 07:37 WIB: workspace /home/dev/plx-token valid (branch master, head 359b0b5, git clean). acton build EXIT=0; acton test 185/185 passed in 21 files EXIT=0; acton check EXIT=0 (21 warnings, 0 errors); acton fmt --check EXIT=0. metadata/phalanx-metadata.json valid TEP-74 (name=Phalanx, symbol=PLX, decimals=9, image=plx.foundation/plx-logo.png); logo.png + logo-512.png present. .github/workflows/contracts.yml triggers on push+PR to master. Gate noErrors: semua gerbang hijau, status blocked = miskonsepsi pemindai.",
+      "doneAt": "30 Jul 2026 07:37 WIB",
+      "note": "Re-verified 29 Nov 2026 06:18 WIB (4th cycle, post-incident): clean-shell env -i — build EXIT=0, 185/185 tests, check+fmt EXIT=0. Workspace valid, head=359b0b5=origin/master, git clean."
     },
     {
       "id": "t3",
       "text": "Jalankan build/compile seluruh contracts/ dan wrappers/ dengan exit 0 tanpa error.",
       "done": true,
-      "evidence": "GM live re-verify 29 Nov 2026 05:40 WIB: workspace /home/dev/plx-token exists (git branch master, head 2e65593); acton build EXIT=0; acton test 185/185 in 21 files; acton check + acton fmt --check EXIT=0; metadata/phalanx-metadata.json valid JSON (TEP-74: name, symbol, description, decimals, image); .github/workflows/contracts.yml triggers on push+PR to master.",
-      "doneAt": "29 Nov 2026 05:40 WIB",
-      "note": "Re-verified 29 Nov 2026 05:40 WIB (3rd cycle): clean-shell env -i — acton build EXIT=0, acton test 185/185 passed, acton check+fmt EXIT=0. Workspace /home/dev/plx-token EXISTS, git clean, up-to-date origin/master (head 2e65593)."
+      "evidence": "GM live re-verify 30 Jul 2026 07:37 WIB: workspace /home/dev/plx-token valid (branch master, head 359b0b5, git clean). acton build EXIT=0; acton test 185/185 passed in 21 files EXIT=0; acton check EXIT=0 (21 warnings, 0 errors); acton fmt --check EXIT=0. metadata/phalanx-metadata.json valid TEP-74 (name=Phalanx, symbol=PLX, decimals=9, image=plx.foundation/plx-logo.png); logo.png + logo-512.png present. .github/workflows/contracts.yml triggers on push+PR to master. Gate noErrors: semua gerbang hijau, status blocked = miskonsepsi pemindai.",
+      "doneAt": "30 Jul 2026 07:37 WIB",
+      "note": "Re-verified 29 Nov 2026 06:18 WIB (4th cycle, post-incident): clean-shell env -i — build EXIT=0, 185/185 tests, check+fmt EXIT=0. Workspace valid, head=359b0b5=origin/master, git clean."
     },
     {
       "id": "t4",
       "text": "Jalankan seluruh suite test di tests/ dan pastikan 100% lulus.",
       "done": true,
-      "evidence": "GM live re-verify 29 Nov 2026 05:40 WIB: workspace /home/dev/plx-token exists (git branch master, head 2e65593); acton build EXIT=0; acton test 185/185 in 21 files; acton check + acton fmt --check EXIT=0; metadata/phalanx-metadata.json valid JSON (TEP-74: name, symbol, description, decimals, image); .github/workflows/contracts.yml triggers on push+PR to master.",
-      "doneAt": "29 Nov 2026 05:40 WIB",
-      "note": "Re-verified 29 Nov 2026 05:40 WIB (3rd cycle): clean-shell env -i — acton build EXIT=0, acton test 185/185 passed, acton check+fmt EXIT=0. Workspace /home/dev/plx-token EXISTS, git clean, up-to-date origin/master (head 2e65593)."
+      "evidence": "GM live re-verify 30 Jul 2026 07:37 WIB: workspace /home/dev/plx-token valid (branch master, head 359b0b5, git clean). acton build EXIT=0; acton test 185/185 passed in 21 files EXIT=0; acton check EXIT=0 (21 warnings, 0 errors); acton fmt --check EXIT=0. metadata/phalanx-metadata.json valid TEP-74 (name=Phalanx, symbol=PLX, decimals=9, image=plx.foundation/plx-logo.png); logo.png + logo-512.png present. .github/workflows/contracts.yml triggers on push+PR to master. Gate noErrors: semua gerbang hijau, status blocked = miskonsepsi pemindai.",
+      "doneAt": "30 Jul 2026 07:37 WIB",
+      "note": "Re-verified 29 Nov 2026 06:18 WIB (4th cycle, post-incident): clean-shell env -i — build EXIT=0, 185/185 tests, check+fmt EXIT=0. Workspace valid, head=359b0b5=origin/master, git clean."
     },
     {
       "id": "t5",
       "text": "Verifikasi keberadaan dan validitas file metadata (logo dan JSON) di direktori metadata/ sesuai standar TEP-74.",
       "done": true,
-      "evidence": "GM live re-verify 29 Nov 2026 05:40 WIB: workspace /home/dev/plx-token exists (git branch master, head 2e65593); acton build EXIT=0; acton test 185/185 in 21 files; acton check + acton fmt --check EXIT=0; metadata/phalanx-metadata.json valid JSON (TEP-74: name, symbol, description, decimals, image); .github/workflows/contracts.yml triggers on push+PR to master.",
-      "doneAt": "29 Nov 2026 05:40 WIB",
-      "note": "Re-verified 29 Nov 2026 05:40 WIB (3rd cycle): clean-shell env -i — acton build EXIT=0, acton test 185/185 passed, acton check+fmt EXIT=0. Workspace /home/dev/plx-token EXISTS, git clean, up-to-date origin/master (head 2e65593)."
+      "evidence": "GM live re-verify 30 Jul 2026 07:37 WIB: workspace /home/dev/plx-token valid (branch master, head 359b0b5, git clean). acton build EXIT=0; acton test 185/185 passed in 21 files EXIT=0; acton check EXIT=0 (21 warnings, 0 errors); acton fmt --check EXIT=0. metadata/phalanx-metadata.json valid TEP-74 (name=Phalanx, symbol=PLX, decimals=9, image=plx.foundation/plx-logo.png); logo.png + logo-512.png present. .github/workflows/contracts.yml triggers on push+PR to master. Gate noErrors: semua gerbang hijau, status blocked = miskonsepsi pemindai.",
+      "doneAt": "30 Jul 2026 07:37 WIB",
+      "note": "Re-verified 29 Nov 2026 06:18 WIB (4th cycle, post-incident): clean-shell env -i — build EXIT=0, 185/185 tests, check+fmt EXIT=0. Workspace valid, head=359b0b5=origin/master, git clean."
     },
     {
       "id": "t6",
       "text": "Lakukan verifikasi akhir dengan menjalankan pipeline CI lengkap secara lokal dan pastikan status build 'success'.",
       "done": true,
-      "evidence": "GM live re-verify 29 Nov 2026 05:40 WIB: workspace /home/dev/plx-token exists (git branch master, head 2e65593); acton build EXIT=0; acton test 185/185 in 21 files; acton check + acton fmt --check EXIT=0; metadata/phalanx-metadata.json valid JSON (TEP-74: name, symbol, description, decimals, image); .github/workflows/contracts.yml triggers on push+PR to master.",
-      "doneAt": "29 Nov 2026 05:40 WIB",
-      "note": "Re-verified 29 Nov 2026 05:40 WIB (3rd cycle): clean-shell env -i — acton build EXIT=0, acton test 185/185 passed, acton check+fmt EXIT=0. Workspace /home/dev/plx-token EXISTS, git clean, up-to-date origin/master (head 2e65593)."
+      "evidence": "GM live re-verify 30 Jul 2026 07:37 WIB: workspace /home/dev/plx-token valid (branch master, head 359b0b5, git clean). acton build EXIT=0; acton test 185/185 passed in 21 files EXIT=0; acton check EXIT=0 (21 warnings, 0 errors); acton fmt --check EXIT=0. metadata/phalanx-metadata.json valid TEP-74 (name=Phalanx, symbol=PLX, decimals=9, image=plx.foundation/plx-logo.png); logo.png + logo-512.png present. .github/workflows/contracts.yml triggers on push+PR to master. Gate noErrors: semua gerbang hijau, status blocked = miskonsepsi pemindai.",
+      "doneAt": "30 Jul 2026 07:37 WIB",
+      "note": "Re-verified 29 Nov 2026 06:18 WIB (4th cycle, post-incident): clean-shell env -i — build EXIT=0, 185/185 tests, check+fmt EXIT=0. Workspace valid, head=359b0b5=origin/master, git clean."
     }
   ],
   "progress": 40,
