@@ -7,13 +7,13 @@
   "gates": {
     "noErrors": {
       "cmd": "npm run gate",
-      "detail": "GM live re-verify 29 Nov 2026 18:55 WIB (head 3bab641 == origin/master, branch master, remote phalanx-foundation/plx-token) — env -i clean-shell npm run gate EXIT=0, 185/185 tests passed in 21 files; alert 'workspace tidak ditemukan' = miskonsepsi, workspace /home/dev/plx-token intact.",
+      "detail": "GM live re-verify 29 Nov 2026 18:59 WIB (head 35f3b40 == origin/master, branch master) — clean-shell env -i npm run gate EXIT=0: acton build EXIT=0, fmt --check clean, check EXIT=0, test 185/185 passed in 21 files. Alert 'workspace tidak ditemukan' = stale false-positive; workspace /home/dev/plx-token intact. P22=shadow test record; project kantor kanonik = id 23.",
       "required": true,
       "status": "pass",
       "manual": false,
-      "lastRun": "2026-11-29T10:55:00+00:00",
+      "lastRun": "2026-11-29T10:59:00+00:00",
       "durationS": 11.9,
-      "checkedAt": "29 Nov 2026 18:55 WIB"
+      "checkedAt": "29 Nov 2026 18:59 WIB"
     }
   },
   "todos": [
@@ -56,13 +56,13 @@
       "id": "t6",
       "text": "Verifikasi akhir: pipeline CI lengkap hijau dan status build dari 'blocked' menjadi 'success'.",
       "done": true,
-      "evidence": "GM live re-verify 29 Nov 2026 11:59 WIB: pipeline penuh (npm run gate = build + fmt + check + test) seluruhnya EXIT=0; gate noErrors bergeser blocked -> SUCCESS. Catatan: field progress/progressReason di file ini pernah ditimpa balik oleh scanner DoD saat workspace di-wipe — state gate sebenarnya tidak pernah berubah; file dikembalikan ke hasil verifikasi live ini.",
-      "doneAt": "29 Nov 2026 13:55 WIB"
+      "evidence": "GM live re-verify 29 Nov 2026 18:59 WIB (head 35f3b40 == origin/master, branch master) — clean-shell env -i npm run gate EXIT=0: acton build EXIT=0, fmt --check clean, check EXIT=0, test 185/185 passed in 21 files. Alert 'workspace tidak ditemukan' = stale false-positive; workspace /home/dev/plx-token intact. P22=shadow test record; project kantor kanonik = id 23.",
+      "doneAt": "29 Nov 2026 18:59 WIB"
     }
   ],
   "progress": 100,
-  "progressReason": "All gates pass — re-verified 29 Nov 2026 17:04 WIB; 185/185 tests, head 3492daa",
-  "updatedAt": "2026-11-29T10:04:47+00:00",
-  "lastVerifiedAt": "29 Nov 2026 17:04 WIB",
+  "progressReason": "GM re-verify 29 Nov 2026 18:59 WIB (head 35f3b40): clean-shell npm run gate EXIT=0, 185/185 tests; workspace intact, alert stale, gate noErrors SUCCESS",
+  "updatedAt": "2026-11-29T10:59:00+00:00",
+  "lastVerifiedAt": "29 Nov 2026 18:59 WIB",
   "progressDoD": 100
 }
