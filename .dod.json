@@ -7,13 +7,13 @@
   "gates": {
     "noErrors": {
       "cmd": "npm run gate",
-      "detail": "GM live re-verify 29 Nov 2026 21:35 WIB (head ced8601 == origin/master, branch master) — clean-shell env -i npm run gate EXIT=0: acton build EXIT=0, fmt --check clean, check EXIT=0, test 185/185 passed in 21 files. Alert 'workspace tidak ditemukan' = stale false-positive; workspace /home/dev/plx-token intact. P22=shadow test record; project kantor kanonik = id 23.",
+      "detail": "GM live re-verify 30 Nov 2026 22:32 WIB (head 4981493, branch master == origin/master): clean-shell env -i npm run gate EXIT=0 — build/check/test 185/185 passed in 21 files. Alert \"workspace tidak ditemukan\" = stale scanner false-positive; workspace /home/dev/plx-token intact, remote phalanx-foundation/plx-token.",
       "required": true,
       "status": "pass",
       "manual": false,
-      "lastRun": "2026-11-29T14:33:03+00:00",
+      "lastRun": "2026-11-29T15:32:00+00:00",
       "durationS": 11.9,
-      "checkedAt": "29 Nov 2026 21:35 WIB"
+      "checkedAt": "30 Nov 2026 22:32 WIB"
     }
   },
   "todos": [
