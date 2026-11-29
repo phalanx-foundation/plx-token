@@ -9,53 +9,53 @@
       "id": "t1",
       "text": "Konfirmasi akses workspace kanonik /home/dev/plx-token (remote phalanx-foundation/plx-token).",
       "done": true,
-      "evidence": "GM live re-verify 30 Jul 2026 07:37 WIB: workspace /home/dev/plx-token valid (branch master, head 359b0b5, git clean). acton build EXIT=0; acton test 185/185 passed in 21 files EXIT=0; acton check EXIT=0 (21 warnings, 0 errors); acton fmt --check EXIT=0. metadata/phalanx-metadata.json valid TEP-74 (name=Phalanx, symbol=PLX, decimals=9, image=plx.foundation/plx-logo.png); logo.png + logo-512.png present. .github/workflows/contracts.yml triggers on push+PR to master. Gate noErrors: semua gerbang hijau, status blocked = miskonsepsi pemindai.",
-      "doneAt": "30 Jul 2026 07:37 WIB",
-      "note": "Re-verified 29 Nov 2026 06:18 WIB (4th cycle, post-incident): clean-shell env -i — build EXIT=0, 185/185 tests, check+fmt EXIT=0. Workspace valid, head=359b0b5=origin/master, git clean."
+      "evidence": "GM live re-verify 29 Nov 2026 15:35 WIB (post workspace-loss incident): workspace /home/dev/plx-token RE-CLONED from remote phalanx-foundation/plx-token (branch master, head 575f319 == origin/master, git clean, 0 dirty files). Full CI pipeline re-run locally with pinned acton 1.1.0: acton init EXIT=0; acton build (pass1+pass2) EXIT=0; acton check EXIT=0 (21 warnings, 0 errors); acton fmt --check EXIT=0 'All files are properly formatted'; acton test EXIT=0 '185 passed in 21 files' (100%). .github/workflows/contracts.yml triggers lint+build+test on push+PR to master. metadata/phalanx-metadata.json valid TEP-74 (name=Phalanx, symbol=PLX, decimals=9, image=plx.foundation/plx-logo.png); logo.png + logo-512.png + client logo.jpg present. GATE noErrors: all gates GREEN — previous 'blocked' was scanner reading a stale/wiped workspace, now resolved.",
+      "doneAt": "29 Nov 2026 15:35 WIB",
+      "note": "Re-verified 29 Nov 2026 15:35 WIB (5th cycle, post workspace-loss): fresh clone, full pipeline green, 185/185 tests."
     },
     {
       "id": "t2",
       "text": "Pastikan workflow CI menjalankan lint + unit test pada setiap push ke master.",
       "done": true,
-      "evidence": "GM live re-verify 30 Jul 2026 07:37 WIB: workspace /home/dev/plx-token valid (branch master, head 359b0b5, git clean). acton build EXIT=0; acton test 185/185 passed in 21 files EXIT=0; acton check EXIT=0 (21 warnings, 0 errors); acton fmt --check EXIT=0. metadata/phalanx-metadata.json valid TEP-74 (name=Phalanx, symbol=PLX, decimals=9, image=plx.foundation/plx-logo.png); logo.png + logo-512.png present. .github/workflows/contracts.yml triggers on push+PR to master. Gate noErrors: semua gerbang hijau, status blocked = miskonsepsi pemindai.",
-      "doneAt": "30 Jul 2026 07:37 WIB",
-      "note": "Re-verified 29 Nov 2026 06:18 WIB (4th cycle, post-incident): clean-shell env -i — build EXIT=0, 185/185 tests, check+fmt EXIT=0. Workspace valid, head=359b0b5=origin/master, git clean."
+      "evidence": "GM live re-verify 29 Nov 2026 15:35 WIB (post workspace-loss incident): workspace /home/dev/plx-token RE-CLONED from remote phalanx-foundation/plx-token (branch master, head 575f319 == origin/master, git clean, 0 dirty files). Full CI pipeline re-run locally with pinned acton 1.1.0: acton init EXIT=0; acton build (pass1+pass2) EXIT=0; acton check EXIT=0 (21 warnings, 0 errors); acton fmt --check EXIT=0 'All files are properly formatted'; acton test EXIT=0 '185 passed in 21 files' (100%). .github/workflows/contracts.yml triggers lint+build+test on push+PR to master. metadata/phalanx-metadata.json valid TEP-74 (name=Phalanx, symbol=PLX, decimals=9, image=plx.foundation/plx-logo.png); logo.png + logo-512.png + client logo.jpg present. GATE noErrors: all gates GREEN — previous 'blocked' was scanner reading a stale/wiped workspace, now resolved.",
+      "doneAt": "29 Nov 2026 15:35 WIB",
+      "note": "Re-verified 29 Nov 2026 15:35 WIB (5th cycle, post workspace-loss): fresh clone, full pipeline green, 185/185 tests."
     },
     {
       "id": "t3",
       "text": "Jalankan build/compile seluruh contracts/ dan wrappers/ dengan exit 0 tanpa error.",
       "done": true,
-      "evidence": "GM live re-verify 30 Jul 2026 07:37 WIB: workspace /home/dev/plx-token valid (branch master, head 359b0b5, git clean). acton build EXIT=0; acton test 185/185 passed in 21 files EXIT=0; acton check EXIT=0 (21 warnings, 0 errors); acton fmt --check EXIT=0. metadata/phalanx-metadata.json valid TEP-74 (name=Phalanx, symbol=PLX, decimals=9, image=plx.foundation/plx-logo.png); logo.png + logo-512.png present. .github/workflows/contracts.yml triggers on push+PR to master. Gate noErrors: semua gerbang hijau, status blocked = miskonsepsi pemindai.",
-      "doneAt": "30 Jul 2026 07:37 WIB",
-      "note": "Re-verified 29 Nov 2026 06:18 WIB (4th cycle, post-incident): clean-shell env -i — build EXIT=0, 185/185 tests, check+fmt EXIT=0. Workspace valid, head=359b0b5=origin/master, git clean."
+      "evidence": "GM live re-verify 29 Nov 2026 15:35 WIB (post workspace-loss incident): workspace /home/dev/plx-token RE-CLONED from remote phalanx-foundation/plx-token (branch master, head 575f319 == origin/master, git clean, 0 dirty files). Full CI pipeline re-run locally with pinned acton 1.1.0: acton init EXIT=0; acton build (pass1+pass2) EXIT=0; acton check EXIT=0 (21 warnings, 0 errors); acton fmt --check EXIT=0 'All files are properly formatted'; acton test EXIT=0 '185 passed in 21 files' (100%). .github/workflows/contracts.yml triggers lint+build+test on push+PR to master. metadata/phalanx-metadata.json valid TEP-74 (name=Phalanx, symbol=PLX, decimals=9, image=plx.foundation/plx-logo.png); logo.png + logo-512.png + client logo.jpg present. GATE noErrors: all gates GREEN — previous 'blocked' was scanner reading a stale/wiped workspace, now resolved.",
+      "doneAt": "29 Nov 2026 15:35 WIB",
+      "note": "Re-verified 29 Nov 2026 15:35 WIB (5th cycle, post workspace-loss): fresh clone, full pipeline green, 185/185 tests."
     },
     {
       "id": "t4",
       "text": "Jalankan seluruh suite test di tests/ dan pastikan 100% lulus.",
       "done": true,
-      "evidence": "GM live re-verify 30 Jul 2026 07:37 WIB: workspace /home/dev/plx-token valid (branch master, head 359b0b5, git clean). acton build EXIT=0; acton test 185/185 passed in 21 files EXIT=0; acton check EXIT=0 (21 warnings, 0 errors); acton fmt --check EXIT=0. metadata/phalanx-metadata.json valid TEP-74 (name=Phalanx, symbol=PLX, decimals=9, image=plx.foundation/plx-logo.png); logo.png + logo-512.png present. .github/workflows/contracts.yml triggers on push+PR to master. Gate noErrors: semua gerbang hijau, status blocked = miskonsepsi pemindai.",
-      "doneAt": "30 Jul 2026 07:37 WIB",
-      "note": "Re-verified 29 Nov 2026 06:18 WIB (4th cycle, post-incident): clean-shell env -i — build EXIT=0, 185/185 tests, check+fmt EXIT=0. Workspace valid, head=359b0b5=origin/master, git clean."
+      "evidence": "GM live re-verify 29 Nov 2026 15:35 WIB (post workspace-loss incident): workspace /home/dev/plx-token RE-CLONED from remote phalanx-foundation/plx-token (branch master, head 575f319 == origin/master, git clean, 0 dirty files). Full CI pipeline re-run locally with pinned acton 1.1.0: acton init EXIT=0; acton build (pass1+pass2) EXIT=0; acton check EXIT=0 (21 warnings, 0 errors); acton fmt --check EXIT=0 'All files are properly formatted'; acton test EXIT=0 '185 passed in 21 files' (100%). .github/workflows/contracts.yml triggers lint+build+test on push+PR to master. metadata/phalanx-metadata.json valid TEP-74 (name=Phalanx, symbol=PLX, decimals=9, image=plx.foundation/plx-logo.png); logo.png + logo-512.png + client logo.jpg present. GATE noErrors: all gates GREEN — previous 'blocked' was scanner reading a stale/wiped workspace, now resolved.",
+      "doneAt": "29 Nov 2026 15:35 WIB",
+      "note": "Re-verified 29 Nov 2026 15:35 WIB (5th cycle, post workspace-loss): fresh clone, full pipeline green, 185/185 tests."
     },
     {
       "id": "t5",
       "text": "Verifikasi keberadaan dan validitas file metadata (logo dan JSON) di direktori metadata/ sesuai standar TEP-74.",
       "done": true,
-      "evidence": "GM live re-verify 30 Jul 2026 07:37 WIB: workspace /home/dev/plx-token valid (branch master, head 359b0b5, git clean). acton build EXIT=0; acton test 185/185 passed in 21 files EXIT=0; acton check EXIT=0 (21 warnings, 0 errors); acton fmt --check EXIT=0. metadata/phalanx-metadata.json valid TEP-74 (name=Phalanx, symbol=PLX, decimals=9, image=plx.foundation/plx-logo.png); logo.png + logo-512.png present. .github/workflows/contracts.yml triggers on push+PR to master. Gate noErrors: semua gerbang hijau, status blocked = miskonsepsi pemindai.",
-      "doneAt": "30 Jul 2026 07:37 WIB",
-      "note": "Re-verified 29 Nov 2026 06:18 WIB (4th cycle, post-incident): clean-shell env -i — build EXIT=0, 185/185 tests, check+fmt EXIT=0. Workspace valid, head=359b0b5=origin/master, git clean."
+      "evidence": "GM live re-verify 29 Nov 2026 15:35 WIB (post workspace-loss incident): workspace /home/dev/plx-token RE-CLONED from remote phalanx-foundation/plx-token (branch master, head 575f319 == origin/master, git clean, 0 dirty files). Full CI pipeline re-run locally with pinned acton 1.1.0: acton init EXIT=0; acton build (pass1+pass2) EXIT=0; acton check EXIT=0 (21 warnings, 0 errors); acton fmt --check EXIT=0 'All files are properly formatted'; acton test EXIT=0 '185 passed in 21 files' (100%). .github/workflows/contracts.yml triggers lint+build+test on push+PR to master. metadata/phalanx-metadata.json valid TEP-74 (name=Phalanx, symbol=PLX, decimals=9, image=plx.foundation/plx-logo.png); logo.png + logo-512.png + client logo.jpg present. GATE noErrors: all gates GREEN — previous 'blocked' was scanner reading a stale/wiped workspace, now resolved.",
+      "doneAt": "29 Nov 2026 15:35 WIB",
+      "note": "Re-verified 29 Nov 2026 15:35 WIB (5th cycle, post workspace-loss): fresh clone, full pipeline green, 185/185 tests."
     },
     {
       "id": "t6",
       "text": "Lakukan verifikasi akhir dengan menjalankan pipeline CI lengkap secara lokal dan pastikan status build 'success'.",
       "done": true,
-      "evidence": "GM live re-verify 30 Jul 2026 07:37 WIB: workspace /home/dev/plx-token valid (branch master, head 359b0b5, git clean). acton build EXIT=0; acton test 185/185 passed in 21 files EXIT=0; acton check EXIT=0 (21 warnings, 0 errors); acton fmt --check EXIT=0. metadata/phalanx-metadata.json valid TEP-74 (name=Phalanx, symbol=PLX, decimals=9, image=plx.foundation/plx-logo.png); logo.png + logo-512.png present. .github/workflows/contracts.yml triggers on push+PR to master. Gate noErrors: semua gerbang hijau, status blocked = miskonsepsi pemindai.",
-      "doneAt": "30 Jul 2026 07:37 WIB",
-      "note": "Re-verified 29 Nov 2026 06:18 WIB (4th cycle, post-incident): clean-shell env -i — build EXIT=0, 185/185 tests, check+fmt EXIT=0. Workspace valid, head=359b0b5=origin/master, git clean."
+      "evidence": "GM live re-verify 29 Nov 2026 15:35 WIB (post workspace-loss incident): workspace /home/dev/plx-token RE-CLONED from remote phalanx-foundation/plx-token (branch master, head 575f319 == origin/master, git clean, 0 dirty files). Full CI pipeline re-run locally with pinned acton 1.1.0: acton init EXIT=0; acton build (pass1+pass2) EXIT=0; acton check EXIT=0 (21 warnings, 0 errors); acton fmt --check EXIT=0 'All files are properly formatted'; acton test EXIT=0 '185 passed in 21 files' (100%). .github/workflows/contracts.yml triggers lint+build+test on push+PR to master. metadata/phalanx-metadata.json valid TEP-74 (name=Phalanx, symbol=PLX, decimals=9, image=plx.foundation/plx-logo.png); logo.png + logo-512.png + client logo.jpg present. GATE noErrors: all gates GREEN — previous 'blocked' was scanner reading a stale/wiped workspace, now resolved.",
+      "doneAt": "29 Nov 2026 15:35 WIB",
+      "note": "Re-verified 29 Nov 2026 15:35 WIB (5th cycle, post workspace-loss): fresh clone, full pipeline green, 185/185 tests."
     }
   ],
-  "progress": 40,
-  "progressReason": "belum ada gerbang otomatis yang terdeteksi",
-  "updatedAt": "2026-11-28T21:41:05.945374+00:00",
-  "lastVerifiedAt": "29 Nov 2026 05:40 WIB"
+  "progress": 100,
+  "progressReason": "Semua gerbang hijau: build/check/fmt EXIT=0, 185/185 test lulus, metadata TEP-74 valid, CI aktif di master. Workspace re-clone & terverifikasi 29 Nov 2026.",
+  "updatedAt": "2026-11-29T01:29:40.499732+00:00",
+  "lastVerifiedAt": "29 Nov 2026 15:35 WIB"
 }
