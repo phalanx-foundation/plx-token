@@ -1,0 +1,11 @@
+date: extra operand '%H:%M:%S'
+Try 'date --help' for more information.
+[noerrors] 
+[noerrors] head=4981493385b8b499f421162b35bd808cb8779444 branch=master
+   Compiling contracts
+    Finished in 116.262086ms
+All files are properly formatted
+  ✓ wallet: cannot burn more jettons than balance 3ms
+
+ ✓ 185 passed in 21 files
+[noerrors] GATE EXIT=0

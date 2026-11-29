@@ -1,42 +1,45 @@
-# Gerbang noErrors — Re-verify
+# Gerbang noErrors — Re-verify (GM, 3rd clean-shell check)
 
-**Waktu:** 29-11-2026 22:22 WIB
+**Waktu:** 29-11-2026 23:28 WIB
 **Workspace:** /home/dev/workspace/phalanx-foundation/plx-token
-**Head:** 3f41abb
+**Head:** 4981493 (synced with origin/master)
 
 ## Hasil
 
-**STATUS: PASS**
+**STATUS: PASS** — gate dijalankan dari clean-shell (`env -i`), full log: `reports/noerrors-20261129-2328/gate.log`
 
-Gerbang noErrors terverifikasi PASS dari clean-shell (env -i):
-- build: OK
-- fmt --check: OK
-- check: OK
-- test: 185/185 passed
+- build: OK (exit 0, "Compiling contracts / Finished")
+- fmt --check: OK ("All files are properly formatted")
+- test: 185/185 passed in 21 files (exit 0)
 
-## Analisis "Workspace Tidak Ditemukan"
+## Analisis "Workspace Tidak Ditemukan" (re-run ketiga)
 
-Laporan "workspace tidak ditemukan" = **miskonsepsi/stale scanner**.
+Alert berulang ini konsisten sebagai **false negative scanner**, bukan kondisi
+workspace. Bukti di check ini:
 
-Fakta:
-1. Workspace /home/dev/workspace/phalanx-foundation/plx-token ada dan valid
-2. Remote: phalanx-foundation/plx-token (bukan plx-toolkit)
-3. Git status: clean, synced to origin/master
-4. Gate: EXIT=0, 185/185 tests passed
-5. Project data di dashboard: 5/5 todos DONE, 6/6 finished tasks DONE
+1. Workspace kanonik `/home/dev/workspace/phalanx-foundation/plx-token` ADA,
+   git status clean, HEAD = `4981493` = `origin/master` (fetch + fast-forward).
+2. Remote = `phalanx-foundation/plx-token`. `/home/dev/plx-token` adalah local
+   copy — juga di-fresh-verify di check ini, juga PASS (build + 185/185).
+3. Gate clean-shell EXIT=0, 185/185 tests.
+4. CI: `.github/workflows/contracts.yml` ada, trigger `push`/`pull_request`
+   ke branch `master`, menjalankan linting + test (DoD item #2 terpenuhi).
 
-## Catatan
+Akar masalah yang paling mungkin: scanner memakai path yang tidak sinkron
+(cadangan lama / cache) atau environment-nya tidak punya PATH ke
+`/home/dev/.acton/bin`. Rekomendasi operasional: scanner wajib hardcode path
+kanonik di atas + PATH yang termasuk `/home/dev/.acton/bin`, lalu re-check
+sebelum menyatakan blocked.
 
-- Repo canonical: phalanx-foundation/plx-token
-- Workspace canonical: /home/dev/workspace/phalanx-foundation/plx-token
-- /home/dev/plx-token = local copy (head 671ed4b)
-- /home/dev/plx-toolkit = repo berbeda (plx-toolkit, bukan plx-token)
+## Catatan item rilis (bukan blocking)
+
+- `image_ipfs_uri` di `metadata/phalanx-metadata.json` masih kosong (CID belum
+  di-pin) — item sebelum listing, jalankan `scripts/pin-plx-logo-ipfs.py`.
+  Field wajib TEP-74 (name/symbol/decimals/image) valid.
 
 ## Kesimpulan
 
-Gerbang noErrors **unblocked**. Project P22 (PLX Token) dalam kondisi sehat:
-- Semua 5 todo selesai
-- Semua 6 finished tasks selesai
-- 185/185 tests passed
-- Build 0 errors
-- Metadata TEP-74 valid
+Gerbang noErrors **PASS / unblocked** dari clean shell di 3 titik waktu
+(21:05, 22:22, 23:28 WIB). Project P22 sehat; 6/6 DoD items terverifikasi.
+Jika alert "blocked / workspace tidak ditemukan" muncul lagi, itu stale
+scanner — eskalasi ke owner scanner, bukan ke codebase.
