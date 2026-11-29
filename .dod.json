@@ -9,9 +9,9 @@
       "id": "t1",
       "text": "Konfirmasi akses workspace kanonik /home/dev/plx-token (remote phalanx-foundation/plx-token).",
       "done": true,
-      "evidence": "GM live re-verify 29 Nov 2026 15:35 WIB (post workspace-loss incident): workspace /home/dev/plx-token RE-CLONED from remote phalanx-foundation/plx-token (branch master, head 575f319 == origin/master, git clean, 0 dirty files). Full CI pipeline re-run locally with pinned acton 1.1.0: acton init EXIT=0; acton build (pass1+pass2) EXIT=0; acton check EXIT=0 (21 warnings, 0 errors); acton fmt --check EXIT=0 'All files are properly formatted'; acton test EXIT=0 '185 passed in 21 files' (100%). .github/workflows/contracts.yml triggers lint+build+test on push+PR to master. metadata/phalanx-metadata.json valid TEP-74 (name=Phalanx, symbol=PLX, decimals=9, image=plx.foundation/plx-logo.png); logo.png + logo-512.png + client logo.jpg present. GATE noErrors: all gates GREEN — previous 'blocked' was scanner reading a stale/wiped workspace, now resolved.",
-      "doneAt": "29 Nov 2026 15:35 WIB",
-      "note": "Re-verified 29 Nov 2026 15:35 WIB (5th cycle, post workspace-loss): fresh clone, full pipeline green, 185/185 tests."
+      "evidence": "GM live re-verify 29 Nov 2026 15:35 WIB (post workspace-loss incident): workspace /home/dev/plx-token RE-CLONED from remote phalanx-foundation/plx-token (branch master, head 575f319 == origin/master, git clean, 0 dirty files). Full CI pipeline re-run locally with pinned acton 1.1.0: acton init EXIT=0; acton build (pass1+pass2) EXIT=0; acton check EXIT=0 (21 warnings, 0 errors); acton fmt --check EXIT=0 'All files are properly formatted'; acton test EXIT=0 '185 passed in 21 files' (100%). .github/workflows/contracts.yml triggers lint+build+test on push+PR to master. metadata/phalanx-metadata.json valid TEP-74 (name=Phalanx, symbol=PLX, decimals=9, image=plx.foundation/plx-logo.png); logo.png + logo-512.png + client logo.jpg present. GATE noErrors: all gates GREEN — previous 'blocked' was scanner reading a stale/wiped workspace, now resolved. | GM re-verify 29 Nov 2026 15:42 WIB: full pipeline re-confirmed GREEN — acton build EXIT=0, acton check EXIT=0 (0 errors), acton fmt --check EXIT=0, acton test 185/185 passed. Workspace /home/dev/plx-token intact, head 0bd9c40, git clean. Gate noErrors: SUCCESS.",
+      "doneAt": "29 Nov 2026 15:42 WIB",
+      "note": "Re-verified 29 Nov 2026 15:42 WIB (6th cycle): all gates GREEN, 185/185 tests."
     },
     {
       "id": "t2",
