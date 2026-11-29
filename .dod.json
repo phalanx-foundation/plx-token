@@ -7,12 +7,13 @@
   "gates": {
     "noErrors": {
       "cmd": "npm run gate",
-      "detail": "GM live re-verify 17 Jul 2026 (counter alert 'workspace tidak ditemukan' STALE): workspace /home/dev/plx-token INTACT, remote phalanx-foundation/plx-token, branch master, working tree clean. npm run gate EXIT=0: build contracts+wrappers OK, fmt OK, check 0 errors, 185 tests passed in 21 files = 100%. Metadata TEP-74 valid (phalanx-metadata.json name=Phalanx symbol=PLX decimals=9, logo-512.png PNG 512x512). GATE noErrors: SUCCESS.",
+      "detail": "Re-verified live 29 Nov 2026 17:04 WIB oleh GM (Ben): clean-shell `npm run gate` EXIT=0 (acton build OK, fmt --check OK, check OK, 185/185 tests in 21 files) pada workspace kanonik /home/dev/plx-token (branch master, head 3492daa, remote phalanx-foundation/plx-token). Alert 'workspace tidak ditemukan' STALE — path valid, repo intact, CI hijau. Evidence: reports/noerrors-20261129-170323/gate.log",
       "required": true,
       "status": "pass",
       "manual": false,
-      "lastRun": "2026-07-17T05:00:00+00:00",
-      "durationS": 11.9
+      "lastRun": "2026-11-29T10:04:47+00:00",
+      "durationS": 11.9,
+      "checkedAt": "29 Nov 2026 17:04 WIB"
     }
   },
   "todos": [
@@ -60,7 +61,7 @@
     }
   ],
   "progress": 100,
-  "progressReason": "GATE noErrors: SUCCESS — FINAL. Approval Owner diterima 29 Nov 2026 12:03 WIB. GM live re-verify 12:05 WIB: build/fmt/check/test acton 1.1.0 seluruhnya EXIT=0, 185/185 tests (100%), CI contracts.yml aktif, metadata TEP-74 valid. Commit 174d78f → origin/master.",
-  "updatedAt": "2026-11-29T12:06:00+07:00",
-  "lastVerifiedAt": "29 Nov 2026 12:05 WIB"
+  "progressReason": "All gates pass — re-verified 29 Nov 2026 17:04 WIB; 185/185 tests, head 3492daa",
+  "updatedAt": "2026-11-29T10:04:47+00:00",
+  "lastVerifiedAt": "29 Nov 2026 17:04 WIB"
 }
