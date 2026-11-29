@@ -7,10 +7,12 @@
   "gates": {
     "noErrors": {
       "cmd": "npm run gate",
-      "detail": "GM live re-verify 29 Nov 2026 11:59 WIB: acton build EXIT=0; acton fmt --check EXIT=0 'All files are properly formatted'; acton check EXIT=0 (0 errors); acton test EXIT=0 '185 passed in 21 files' (100%). CI .github/workflows/contracts.yml aktif (lint+build+test on push & PR ke master, acton di-pin dari Acton.toml). Metadata TEP-74 valid: name=Phalanx symbol=PLX decimals=9; logo-512.png PNG 512x512. GATE noErrors: SUCCESS.",
+      "detail": "GM live re-verify 29 Nov 2026 12:05 WIB (final, approval Owner diterima): acton build EXIT=0; acton fmt --check EXIT=0 'All files are properly formatted'; acton check EXIT=0 (0 errors); acton test EXIT=0 '185 passed in 21 files' (100%). CI .github/workflows/contracts.yml aktif (lint+build+test on push & PR ke master, acton di-pin dari Acton.toml). Metadata TEP-74 valid: name=Phalanx symbol=PLX decimals=9; logo-512.png PNG 512x512. GATE noErrors: SUCCESS.",
       "required": true,
       "status": "pass",
-      "manual": false
+      "manual": false,
+      "lastRun": "2026-11-29T05:06:00+00:00",
+      "durationS": 7.6
     }
   },
   "todos": [
@@ -58,7 +60,7 @@
     }
   ],
   "progress": 100,
-  "progressReason": "GATE noErrors: SUCCESS — GM live re-verify 29 Nov 2026 11:59 WIB: build/fmt/check/test acton 1.1.0 seluruhnya EXIT=0, 185/185 tests (100%), CI contracts.yml aktif, metadata TEP-74 valid.",
-  "updatedAt": "2026-11-29T11:59:00+07:00",
-  "lastVerifiedAt": "29 Nov 2026 11:59 WIB"
+  "progressReason": "GATE noErrors: SUCCESS — FINAL. Approval Owner diterima 29 Nov 2026 12:03 WIB. GM live re-verify 12:05 WIB: build/fmt/check/test acton 1.1.0 seluruhnya EXIT=0, 185/185 tests (100%), CI contracts.yml aktif, metadata TEP-74 valid. Commit 174d78f → origin/master.",
+  "updatedAt": "2026-11-29T12:06:00+07:00",
+  "lastVerifiedAt": "29 Nov 2026 12:05 WIB"
 }
