@@ -11,9 +11,9 @@
       "required": true,
       "status": "pass",
       "manual": false,
-      "lastRun": "2026-11-29T19:40:23.229221+00:00",
-      "durationS": 6.6,
-      "checkedAt": "30 Nov 2026 02:58 WIB"
+      "lastRun": "2026-11-29T23:32:53.000000+00:00",
+      "durationS": 7.0,
+      "checkedAt": "30 Nov 2026 15:59 WIB"
     }
   },
   "todos": [
@@ -61,8 +61,8 @@
     }
   ],
   "progress": 95,
-  "progressReason": "semua gerbang lulus, menunggu konfirmasi user",
-  "updatedAt": "2026-11-29T19:40:23.229249+00:00",
-  "lastVerifiedAt": "29 Nov 2026 21:05 WIB",
+  "progressReason": "gerbang noErrors lulus (ke-7), menunggu konfirmasi user",
+  "updatedAt": "2026-11-29T23:32:53.000000+00:00",
+  "lastVerifiedAt": "30 Nov 2026 15:59 WIB",
   "progressDoD": 100
 }
