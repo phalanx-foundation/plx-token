@@ -7,13 +7,13 @@
   "gates": {
     "noErrors": {
       "cmd": "npm run gate",
-      "detail": "GM live re-verify 30 Nov 2026 22:32 WIB (head 4981493, branch master == origin/master): clean-shell env -i npm run gate EXIT=0 — build/check/test 185/185 passed in 21 files. Alert \"workspace tidak ditemukan\" = stale scanner false-positive; workspace /home/dev/plx-token intact, remote phalanx-foundation/plx-token.",
+      "detail": "GM live re-verify 30 Nov 2026 01:03 WIB (head 8e59a7a, branch master == origin/master): clean-shell env -i npm run gate EXIT=0 — acton check 0 errors, build OK, 185/185 tests passed in 21 files. Workspace /home/dev/plx-token intact, remote phalanx-foundation/plx-token; alert \"workspace tidak ditemukan\" = stale scanner false-positive (repeated 4th time).",
       "required": true,
       "status": "pass",
       "manual": false,
-      "lastRun": "2026-11-29T15:32:00+00:00",
-      "durationS": 11.9,
-      "checkedAt": "30 Nov 2026 22:32 WIB"
+      "lastRun": "2026-11-29T18:03:12+00:00",
+      "durationS": 7.4,
+      "checkedAt": "30 Nov 2026 01:03 WIB"
     }
   },
   "todos": [
@@ -60,9 +60,9 @@
       "doneAt": "29 Nov 2026 18:59 WIB"
     }
   ],
-  "progress": 100,
-  "progressReason": "Semua gerbang lulus: workspace ditemukan, noErrors gate EXIT=0 (185/185 tests), CI workflow aktif, metadata TEP-74 valid",
-  "updatedAt": "2026-11-29T14:39:11.844811+00:00",
+  "progress": 95,
+  "progressReason": "semua gerbang lulus, menunggu konfirmasi user",
+  "updatedAt": "2026-11-29T17:42:33.021336+00:00",
   "lastVerifiedAt": "29 Nov 2026 21:05 WIB",
   "progressDoD": 100
 }
