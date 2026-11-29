@@ -7,12 +7,12 @@
   "gates": {
     "noErrors": {
       "cmd": "npm run gate",
-      "detail": "GM live re-verify 29 Nov 2026 12:05 WIB (final, approval Owner diterima): acton build EXIT=0; acton fmt --check EXIT=0 'All files are properly formatted'; acton check EXIT=0 (0 errors); acton test EXIT=0 '185 passed in 21 files' (100%). CI .github/workflows/contracts.yml aktif (lint+build+test on push & PR ke master, acton di-pin dari Acton.toml). Metadata TEP-74 valid: name=Phalanx symbol=PLX decimals=9; logo-512.png PNG 512x512. GATE noErrors: SUCCESS.",
+      "detail": "Staff-coder re-verify 29 Nov 2026 12:38 WIB (counter alert 'workspace tidak ditemukan' — alert STALE, workspace /home/dev/plx-token ADANya dan terbaca): npm run gate EXIT=0 durasi 6.7s (build 7.5ms, fmt OK, check 0 errors, test 185 passed in 21 files = 100%). CI .github/workflows/contracts.yml aktif (lint+build+test on push & PR ke master, acton 1.1.0 pinned dari Acton.toml). Metadata TEP-74 valid: phalanx-metadata.json name=Phalanx symbol=PLX decimals=9; logo-512.png PNG 512x512 RGBA. Working tree clean, branch master. GATE noErrors: SUCCESS.",
       "required": true,
       "status": "pass",
       "manual": false,
-      "lastRun": "2026-11-29T05:06:00+00:00",
-      "durationS": 7.6
+      "lastRun": "2026-11-29T05:38:00+00:00",
+      "durationS": 6.7
     }
   },
   "todos": [
