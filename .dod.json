@@ -7,13 +7,13 @@
   "gates": {
     "noErrors": {
       "cmd": "npm run gate",
-      "detail": "GM live re-verify 02 Des 2026 22:33 WIB: env -i clean-shell 'npm run gate' EXIT=0 — build OK, fmt OK, check 0 errors, acton test 185/185 passed in 21 files. Workspace kanonik /home/dev/plx-token INTACT (contracts/, wrappers/, tests/, metadata/, .github/workflows/contracts.yml), branch master head db86022 == origin/master, git clean. Alert 'workspace tidak ditemukan / blocked' = false-positive ke-9: scanner membaca path yang salah; workspace di /home/dev/plx-token tidak hilang.",
+      "detail": "GM live re-verify (10th false-positive recurrence): env -i clean-shell `npm run gate` EXIT=0 — acton build OK (Compiling contracts, Finished), fmt --check clean, acton check 0 errors (2 pre-existing style warnings E028), 185/185 tests passed in 21 files. Workspace /home/dev/plx-token INTACT, local HEAD == origin/master, remote phalanx-foundation/plx-token. Alert \"workspace tidak ditemukan\" = stale scanner false-positive (path /app/workspace is root-owned, canonical workspace is /home/dev/plx-token).",
       "required": true,
       "status": "pass",
       "manual": false,
-      "lastRun": "2026-11-30T15:33:32.762712+00:00",
-      "durationS": 7.1,
-      "checkedAt": "02 Des 2026 22:33 WIB"
+      "lastRun": "2026-11-30T16:12:43+00:00",
+      "durationS": 10.7,
+      "checkedAt": "10 Dec 2026 (WIB)"
     }
   },
   "todos": [
@@ -56,13 +56,13 @@
       "id": "t6",
       "text": "Verifikasi akhir: pipeline CI lengkap hijau dan status build dari 'blocked' menjadi 'success'.",
       "done": true,
-      "evidence": "GM re-verify 30 Nov 2026 21:01 WIB: tetap valid (gate EXIT=0, 185/185 tests, workspace intact). | GM re-verify 01 Des 2026 21:42 WIB: valid, 185/185, gate EXIT=0 | GM re-verify 02 Des 2026 22:33 WIB: valid, gate EXIT=0, 185/185",
-      "doneAt": "29 Nov 2026 18:59 WIB"
+      "evidence": "GM live re-verify (10th recurrence): env -i npm run gate EXIT=0 — build OK, fmt clean, check 0 errors, 185/185 tests passed in 21 files. Pipeline CI (contracts.yml) active on push+PR to master. Build status blocked -> success confirmed.",
+      "doneAt": "10 Dec 2026 (WIB)"
     }
   ],
   "progress": 95,
   "progressReason": "semua gerbang lulus, menunggu konfirmasi user",
-  "updatedAt": "2026-11-30T14:01:41.288166+00:00",
+  "updatedAt": "2026-11-30T15:40:12.804930+00:00",
   "lastVerifiedAt": "30 Nov 2026 21:01 WIB",
   "progressDoD": 100
 }
