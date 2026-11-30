@@ -7,13 +7,13 @@
   "gates": {
     "noErrors": {
       "cmd": "npm run gate",
-      "detail": "GM re-verify 1 Des 2026 00:30 WIB: workspace /home/dev/plx-token INTACT, remote phalanx-foundation/plx-token OK, clean-shell npm run gate EXIT=0 (build+fmt+check+test), 185/185 tests, TEP-74 metadata valid. Alert workspace-tidak-ditemukan = false-positive scanner (workspace di /home/dev/plx-token, bukan path lama).",
+      "detail": "GM live re-verify 30 Nov 2026 21:01 WIB: clean-shell env -i npm run gate EXIT=0 — acton check 0 errors, build OK, fmt OK, 185/185 tests passed in 21 files. Workspace /home/dev/plx-token intact, remote phalanx-foundation/plx-token. Alert \"workspace tidak ditemukan\" = stale scanner false-positive (7th recurrence).",
       "required": true,
       "status": "pass",
       "manual": false,
-      "lastRun": "2026-11-30T20:21:30",
-      "durationS": 15.0,
-      "checkedAt": "01 Des 2026 00:30 WIB"
+      "lastRun": "2026-11-30T14:01:41+00:00",
+      "durationS": 7.1,
+      "checkedAt": "30 Nov 2026 21:01 WIB"
     }
   },
   "todos": [
@@ -56,13 +56,13 @@
       "id": "t6",
       "text": "Verifikasi akhir: pipeline CI lengkap hijau dan status build dari 'blocked' menjadi 'success'.",
       "done": true,
-      "evidence": "GM live re-verify 30 Nov 2026 15:33 WIB: pipeline CI lengkap dijalankan lokal (env -i npm run gate) EXIT=0  GM re-verify 30 Nov 2026 15:33 WIB: tetap valid (workflow contracts.yml lint+build+test on push/PR ke master). | GM re-verify 01 Des 2026 00:30 WIB: tetap valid (185/185, gate EXIT=0).",
+      "evidence": "GM live re-verify 30 Nov 2026 15:33 WIB: pipeline CI lengkap dijalankan lokal (env -i npm run gate) EXIT=0  GM re-verify 30 Nov 2026 15:33 WIB: tetap valid (workflow contracts.yml lint+build+test on push/PR ke master). | GM re-verify 01 Des 2026 00:30 WIB: tetap valid (185/185, gate EXIT=0). | GM re-verify 30 Nov 2026 21:01 WIB: tetap valid (gate EXIT=0, 185/185 tests, workspace intact).",
       "doneAt": "29 Nov 2026 18:59 WIB"
     }
   ],
-  "progress": 100,
-  "progressReason": "6/6 DoD closed — build 2-pass 0, check 0, test 185 passed, metadata valid, CI aktif; gerbang noErrors PASS (re-verify 30 Nov 2026 19:20 WIB)",
-  "updatedAt": "2026-11-30T11:41:11.268861+00:00",
-  "lastVerifiedAt": "30 Nov 2026 19:20 WIB",
+  "progress": 95,
+  "progressReason": "semua gerbang lulus, menunggu konfirmasi user",
+  "updatedAt": "2026-11-30T14:01:41.288166+00:00",
+  "lastVerifiedAt": "30 Nov 2026 21:01 WIB",
   "progressDoD": 100
 }
