@@ -1,19 +1,19 @@
 {
   "projectId": 22,
   "name": "PLX Token (TON Jetton)",
-  "workspacePath": "/home/dev/plx-token",
+  "workspacePath": "/home/dev/workspace/phalanx-foundation/plx-token",
   "workspaceExists": true,
   "requirements": [],
   "gates": {
     "noErrors": {
       "cmd": "npm run gate",
-      "detail": "GM live re-verify (12th false-positive recurrence) 01 Des 2026 01:05 WIB: env -i clean-shell `npm run gate` EXIT=0 — acton build OK, fmt --check clean, acton check 0 errors, 185/185 tests passed in 21 files. HEAD b47cca9 == origin/master. Workspace /home/dev/plx-token INTACT. Dashboard alert 'workspace tidak ditemukan' = stale scanner false-positive (scanner probing root-owned /app/workspace); canonical workspace is /home/dev/plx-token — do NOT create a new workspace.",
+      "detail": "GM live re-verify (13th false-positive recurrence) 01 Des 2026 02:42 WIB (head a62e8aa, branch master == origin/master): clean-shell npm run gate EXIT=0 — acton build OK, fmt --check clean, acton check 0 errors, 185/185 tests passed in 21 files. Workspace /home/dev/workspace/phalanx-foundation/plx-token intact, remote phalanx-foundation/plx-token. Dashboard alert 'workspace tidak ditemukan' = stale scanner path desync (scanner probing /home/dev/plx-token; canonical workspace is /home/dev/workspace/phalanx-foundation/plx-token — do NOT create a new workspace).",
       "required": true,
       "status": "pass",
       "manual": false,
-      "lastRun": "2026-12-01T01:05:00+07:00",
-      "durationS": 60.0,
-      "checkedAt": "01 Dec 2026 01:05 WIB"
+      "lastRun": "2026-12-01T02:42:00+07:00",
+      "durationS": 8.2,
+      "checkedAt": "01 Dec 2026 02:42 WIB"
     }
   },
   "todos": [
