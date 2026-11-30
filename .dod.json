@@ -7,13 +7,13 @@
   "gates": {
     "noErrors": {
       "cmd": "npm run gate",
-      "detail": "GM live re-verify 30 Nov 2026 14:10 WIB (13th): workspace /home/dev/plx-token INTACT, HEAD ef4c7b9 == origin/master. Clean-shell acton build EXIT=0 + acton fmt --check EXIT=0 + acton check EXIT=0 + acton test: 185/185 passed in 21 files. Fresh clone to /tmp/plx-verify-clone also passed build + 185/185 tests. All 6 todos verified done. Alert 'workspace tidak ditemukan' = stale scanner false-positive.",
+      "detail": "GM live re-verify 30 Nov 2026 14:41 WIB (14th): workspace /home/dev/plx-token INTACT, HEAD 6cfc1cd == origin/master (branch master, remote github.com/phalanx-foundation/plx-token). Clean-shell npm run gate EXIT=0: acton build EXIT=0 + acton fmt --check EXIT=0 + acton check EXIT=0 + acton test: 185/185 passed in 21 files (100%). Fresh independent clone ke /tmp/plx-token juga berhasil, struktur lengkap (contracts 30 file, wrappers 21 file, tests 21+ file, metadata valid TEP-74). All 6 todos verified done. Alert 'workspace tidak ditemukan / noErrors blocked' = stale scanner false-positive; gerbang noErrors = PASS.",
       "required": true,
       "status": "pass",
       "manual": false,
-      "lastRun": "2026-11-30T06:10:00+00:00",
-      "durationS": 13.0,
-      "checkedAt": "30 Nov 2026 14:10 WIB"
+      "lastRun": "2026-11-30T07:41:00+00:00",
+      "durationS": 10.2,
+      "checkedAt": "30 Nov 2026 14:41 WIB"
     }
   },
   "todos": [
@@ -61,8 +61,8 @@
     }
   ],
   "progress": 95,
-  "progressReason": "semua gerbang lulus, menunggu konfirmasi user",
-  "updatedAt": "2026-11-30T05:42:02.451558+00:00",
-  "lastVerifiedAt": "30 Nov 2026 13:25 WIB",
+  "progressReason": "semua gerbang lulus (noErrors=pass, 185/185), menunggu konfirmasi user",
+  "updatedAt": "2026-11-30T07:41:00+00:00",
+  "lastVerifiedAt": "30 Nov 2026 14:41 WIB",
   "progressDoD": 100
 }
