@@ -1,0 +1,5 @@
+  ✓ wallet: owner can burn jettons 3ms
+  ✓ wallet: non-owner cannot burn jettons 3ms
+  ✓ wallet: cannot burn more jettons than balance 3ms
+
+ ✓ 185 passed in 21 files

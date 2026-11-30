@@ -1,30 +1,23 @@
-# noErrors gate — FRESH GM local pipeline run
+# noErrors gate — GM live re-verify (11th false-positive recurrence)
 
-Time : 30 Nov 2026, 17:32 WIB (Asia/Jakarta)
-Repo : /home/dev/plx-token @ master (in-sync origin/master @ 14c7eb8)
+Time : 01 Des 2026, 00:32 WIB (Asia/Jakarta)
+Repo : /home/dev/plx-token @ master (HEAD fba8fb7, in-sync origin/master)
+Trigger: dashboard alert "noErrors=blocked (workspace tidak ditemukan)" — KEDUA BELAS kali muncul.
 
-## Step results (exit codes)
-1. acton build (pass 1, gen bootstrap) : 0
-2. acton build (pass 2, real gate)     : 0
-3. acton fmt --check                   : 0 — All files are properly formatted
-4. acton check (lint)                  : 0 — non-blocking, 0 errors
-5. acton test                          : 0 — 185 passed in 21 files
+## Hasil (env -i clean shell, `npm run gate`)
+1. acton build        : EXIT 0 (Compiling contracts, Finished)
+2. acton fmt --check  : EXIT 0 — All files properly formatted
+3. acton check (lint) : EXIT 0 — 0 errors
+4. acton test         : EXIT 0 — 185 passed in 21 files
 
 ## Metadata (TEP-74)
-- metadata/phalanx-metadata.json : valid JSON
-- metadata/logo.png              : PNG 256x256 RGBA (100,628 bytes)
+- metadata/phalanx-metadata.json : valid JSON (name/symbol/decimals/image)
+- metadata/logo.png              : PNG 256x256 RGBA
 
 ## CI
 - .github/workflows/contracts.yml aktif pada push/PR ke branch master
-- Steps: acton check (non-blocking) → acton fmt --check (blocking) → acton test (185)
-- Acton di-pin 1.1.0 dari Acton.toml [toolchain]
 
-## DoD todo closure
-- [x] 1. Akses workspace: /home/dev/plx-token (git in-sync dengan origin/master)
-- [x] 2. CI workflow .github/workflows/contracts.yml ada & berjalan pada push ke master
-- [x] 3. Build/compile contracts/ + wrappers/ exit 0 (2-pass)
-- [x] 4. 185/185 test case lulus (21 test files)
-- [x] 5. Metadata TEP-74 valid (JSON + logo.png)
-- [x] 6. Pipeline lokal penuh EXIT=0 → gerbang noErrors: SUCCESS
-
-Gate status: SUCCESS
+## Akar masalah (pola berulang, ke-11)
+Alert "workspace tidak ditemukan" = false-positive scanner: scanner memprobe path root-owned
+(app/workspace style), bukan workspace kanonik /home/dev/plx-token (owner dev, git remote
+phalanx-foundation/plx-token, intact). Workspace TIDAK hilang, TIDAK perlu dibuat ulang.
