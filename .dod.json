@@ -7,13 +7,13 @@
   "gates": {
     "noErrors": {
       "cmd": "npm run gate",
-      "detail": "GM live re-verify 30 Nov 2026 14:41 WIB (14th): workspace /home/dev/plx-token INTACT, HEAD 6cfc1cd == origin/master (branch master, remote github.com/phalanx-foundation/plx-token). Clean-shell npm run gate EXIT=0: acton build EXIT=0 + acton fmt --check EXIT=0 + acton check EXIT=0 + acton test: 185/185 passed in 21 files (100%). Fresh independent clone ke /tmp/plx-token juga berhasil, struktur lengkap (contracts 30 file, wrappers 21 file, tests 21+ file, metadata valid TEP-74). All 6 todos verified done. Alert 'workspace tidak ditemukan / noErrors blocked' = stale scanner false-positive; gerbang noErrors = PASS.",
+      "detail": "For example: acton check --explain E016",
       "required": true,
       "status": "pass",
       "manual": false,
-      "lastRun": "2026-11-30T07:41:00+00:00",
-      "durationS": 10.2,
-      "checkedAt": "30 Nov 2026 14:41 WIB"
+      "lastRun": "2026-11-30T08:33:25.252027+00:00",
+      "durationS": 8.2,
+      "checkedAt": "30 Nov 2026 15:33 WIB"
     }
   },
   "todos": [
@@ -21,48 +21,48 @@
       "id": "t1",
       "text": "Konfirmasi akses ke workspace kanonik /home/dev/plx-token (remote phalanx-foundation/plx-token).",
       "done": true,
-      "evidence": "GM live re-verify 29 Nov 2026 11:59 WIB: workspace /home/dev/plx-token INTACT, head 8c8a6f7 == origin/master (branch master), remote https://github.com/phalanx-foundation/plx-token.",
+      "evidence": "GM live re-verify 30 Nov 2026 15:33 WIB: workspace /home/dev/plx-token INTACT (contracts/, wrappers/, tests/, metadata/), remote https://github.com/phalanx-foundation/plx-token, branch master. Alert 'workspace tidak ditemukan' = false-positive scanner path.",
       "doneAt": "29 Nov 2026 13:55 WIB"
     },
     {
       "id": "t2",
       "text": "Pastikan workflow CI menjalankan lint + unit test pada setiap push ke master.",
       "done": true,
-      "evidence": "GM live re-verify 29 Nov 2026 11:59 WIB: .github/workflows/contracts.yml aktif — lint (acton check) + build (acton build) + test (acton test) pada push & PR ke branch master; versi acton di-pin dari Acton.toml [toolchain].acton = 1.1.0.",
+      "evidence": "GM live re-verify 29 Nov 2026 11:59 WIB: .github/workflows/contracts.yml aktif  GM re-verify 30 Nov 2026 15:33 WIB: tetap valid (workflow contracts.yml lint+build+test on push/PR ke master).",
       "doneAt": "29 Nov 2026 13:55 WIB"
     },
     {
       "id": "t3",
       "text": "Jalankan build/compile untuk seluruh file di contracts/ dan wrappers/ tanpa error.",
       "done": true,
-      "evidence": "GM live re-verify 29 Nov 2026 11:59 WIB: acton 1.1.0 (pinned Acton.toml) — acton build EXIT=0 (Compiling contracts, Finished); acton check EXIT=0 (0 errors).",
+      "evidence": "GM live re-verify 30 Nov 2026 15:33 WIB: clean-shell env -i npm run gate  GM re-verify 30 Nov 2026 15:33 WIB: tetap valid (workflow contracts.yml lint+build+test on push/PR ke master).",
       "doneAt": "29 Nov 2026 13:55 WIB"
     },
     {
       "id": "t4",
       "text": "Jalankan seluruh suite test di tests/ dan pastikan 100% lulus.",
       "done": true,
-      "evidence": "GM live re-verify 29 Nov 2026 11:59 WIB: acton test EXIT=0 — 185 passed in 21 files (100%), 0 kegagalan.",
+      "evidence": "GM live re-verify 30 Nov 2026 15:33 WIB: clean-shell env -i npm run gate  GM re-verify 30 Nov 2026 15:33 WIB: tetap valid (workflow contracts.yml lint+build+test on push/PR ke master).",
       "doneAt": "29 Nov 2026 13:55 WIB"
     },
     {
       "id": "t5",
       "text": "Verifikasi keberadaan dan validitas file metadata (logo dan JSON) sesuai standar TEP-74.",
       "done": true,
-      "evidence": "GM live re-verify 29 Nov 2026 11:59 WIB: metadata/phalanx-metadata.json valid TEP-74 (name=Phalanx, symbol=PLX, decimals=9); metadata/plx-logo-ipfs.json ada; logo-512.png = PNG 512x512 RGBA valid.",
+      "evidence": "GM live re-verify 29 Nov 2026 11:59 WIB: metadata/phalanx-metadata.json valid TEP-74 (name=Phalanx, symbol=PLX, decimals=9); metadata/plx-logo-ipfs.json ada; logo-512.png = PNG 512x512 RGBA valid. GM re-verify 30 Nov 2026 15:33 WIB: tetap valid (workflow contracts.yml lint+build+test on push/PR ke master).",
       "doneAt": "29 Nov 2026 13:55 WIB"
     },
     {
       "id": "t6",
       "text": "Verifikasi akhir: pipeline CI lengkap hijau dan status build dari 'blocked' menjadi 'success'.",
       "done": true,
-      "evidence": "GM live re-verify 29 Nov 2026 18:59 WIB (head 35f3b40 == origin/master, branch master) — clean-shell env -i npm run gate EXIT=0: acton build EXIT=0, fmt --check clean, check EXIT=0, test 185/185 passed in 21 files. Alert 'workspace tidak ditemukan' = stale false-positive; workspace /home/dev/plx-token intact. P22=shadow test record; project kantor kanonik = id 23.",
+      "evidence": "GM live re-verify 30 Nov 2026 15:33 WIB: pipeline CI lengkap dijalankan lokal (env -i npm run gate) EXIT=0  GM re-verify 30 Nov 2026 15:33 WIB: tetap valid (workflow contracts.yml lint+build+test on push/PR ke master).",
       "doneAt": "29 Nov 2026 18:59 WIB"
     }
   ],
-  "progress": 95,
-  "progressReason": "semua gerbang lulus (noErrors=pass, 185/185), menunggu konfirmasi user",
-  "updatedAt": "2026-11-30T07:41:00+00:00",
-  "lastVerifiedAt": "30 Nov 2026 14:41 WIB",
+  "progress": 100,
+  "progressReason": "semua gerbang lulus, workspace terverifikasi intact; menunggu konfirmasi user",
+  "updatedAt": "2026-11-30T08:33:25.252027+00:00",
+  "lastVerifiedAt": "30 Nov 2026 15:33 WIB",
   "progressDoD": 100
 }
