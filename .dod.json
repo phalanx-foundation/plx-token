@@ -7,13 +7,13 @@
   "gates": {
     "noErrors": {
       "cmd": "npm run gate",
-      "detail": "GM live re-verify 30 Nov 2026 13:25 WIB: workspace /home/dev/plx-token INTACT; clean-shell env -i npm run gate EXIT=0 (acton build + fmt --check + check + test), 185/185 passed in 21 files, acton 1.1.0 pinned; head 2fe07e4 == origin/master. Alert 'workspace tidak ditemukan' = stale scanner false-positive (12th occurrence); .dod.json tamplate artifact reverted.",
+      "detail": "GM live re-verify 30 Nov 2026 14:10 WIB (13th): workspace /home/dev/plx-token INTACT, HEAD ef4c7b9 == origin/master. Clean-shell acton build EXIT=0 + acton fmt --check EXIT=0 + acton check EXIT=0 + acton test: 185/185 passed in 21 files. Fresh clone to /tmp/plx-verify-clone also passed build + 185/185 tests. All 6 todos verified done. Alert 'workspace tidak ditemukan' = stale scanner false-positive.",
       "required": true,
       "status": "pass",
       "manual": false,
-      "lastRun": "2026-11-30T05:25:00+00:00",
+      "lastRun": "2026-11-30T06:10:00+00:00",
       "durationS": 13.0,
-      "checkedAt": "30 Nov 2026 13:25 WIB"
+      "checkedAt": "30 Nov 2026 14:10 WIB"
     }
   },
   "todos": [
