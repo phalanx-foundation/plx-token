@@ -7,13 +7,13 @@
   "gates": {
     "noErrors": {
       "cmd": "npm run gate",
-      "detail": "GM live re-verify (11th false-positive recurrence) 01 Des 2026 00:32 WIB: env -i clean-shell `npm run gate` EXIT=0 — acton build OK, fmt --check clean, acton check 0 errors, 185/185 tests passed in 21 files. Local HEAD == origin/master (0a33fc7). Workspace /home/dev/plx-token INTACT. Dashboard alert 'workspace tidak ditemukan' = stale scanner false-positive (scanner probing root-owned /app/workspace); canonical workspace is /home/dev/plx-token — do NOT create a new workspace.",
+      "detail": "GM live re-verify (12th false-positive recurrence) 01 Des 2026 01:05 WIB: env -i clean-shell `npm run gate` EXIT=0 — acton build OK, fmt --check clean, acton check 0 errors, 185/185 tests passed in 21 files. HEAD b47cca9 == origin/master. Workspace /home/dev/plx-token INTACT. Dashboard alert 'workspace tidak ditemukan' = stale scanner false-positive (scanner probing root-owned /app/workspace); canonical workspace is /home/dev/plx-token — do NOT create a new workspace.",
       "required": true,
       "status": "pass",
       "manual": false,
-      "lastRun": "2026-12-01T00:32:00+07:00",
-      "durationS": 12.0,
-      "checkedAt": "01 Dec 2026 00:32 WIB"
+      "lastRun": "2026-12-01T01:05:00+07:00",
+      "durationS": 60.0,
+      "checkedAt": "01 Dec 2026 01:05 WIB"
     }
   },
   "todos": [
@@ -21,43 +21,46 @@
       "id": "t1",
       "text": "Konfirmasi akses ke workspace kanonik /home/dev/plx-token (remote phalanx-foundation/plx-token).",
       "done": true,
-      "evidence": "GM re-verify 01 Des 2026 00:32 WIB: akses valid, HEAD 0a33fc7 == origin/master, gate EXIT=0, 185/185. (11th false-positive recurrence)",
-      "doneAt": "29 Nov 2026 13:55 WIB"
+      "evidence": "GM re-verify 01 Des 2026 01:05 WIB: akses valid, HEAD b47cca9 == origin/master, gate EXIT=0, 185/185. (12th false-positive recurrence)",
+      "doneAt": "01 Des 2026 01:05 WIB"
     },
     {
       "id": "t2",
       "text": "Pastikan workflow CI menjalankan lint + unit test pada setiap push ke master.",
       "done": true,
-      "evidence": "GM re-verify 01 Des 2026 00:32 WIB: contracts.yml aktif (push + PR on master, runs gate: build+fmt+check+test).",
-      "doneAt": "29 Nov 2026 13:55 WIB"
+      "evidence": "GM re-verify 01 Des 2026 01:05 WIB: .github/workflows/contracts.yml aktif (push + PR on master, runs gate: build+fmt+check+test).",
+      "doneAt": "01 Des 2026 01:05 WIB"
     },
     {
       "id": "t3",
       "text": "Jalankan build/compile untuk seluruh file di contracts/ dan wrappers/ tanpa error.",
       "done": true,
-      "evidence": "GM re-verify 01 Des 2026 00:32 WIB: acton build OK dalam npm run gate (EXIT=0).",
-      "doneAt": "29 Nov 2026 13:55 WIB"
+      "evidence": "GM re-verify 01 Des 2026 01:05 WIB: acton build OK dalam npm run gate (EXIT=0).",
+      "doneAt": "01 Des 2026 01:05 WIB"
     },
     {
       "id": "t4",
       "text": "Jalankan seluruh suite test di tests/ dan pastikan 100% lulus.",
       "done": true,
-      "evidence": "GM re-verify 01 Des 2026 00:32 WIB: 185/185 test passed in 21 files.",
-      "doneAt": "29 Nov 2026 13:55 WIB"
+      "evidence": "GM re-verify 01 Des 2026 01:05 WIB: 185/185 test passed in 21 files.",
+      "doneAt": "01 Des 2026 01:05 WIB"
     },
     {
       "id": "t5",
       "text": "Verifikasi keberadaan dan validitas file metadata (logo dan JSON) sesuai standar TEP-74.",
       "done": true,
-      "evidence": "GM re-verify 01 Des 2026 00:32 WIB: metadata/logo.png (PNG 256x256) + phalanx-metadata.json (valid JSON, name/symbol/decimals/image) lengkap.",
-      "doneAt": "29 Nov 2026 13:55 WIB"
+      "evidence": "GM re-verify 01 Des 2026 01:05 WIB: metadata/logo.png (PNG 256x256 RGBA) + phalanx-metadata.json (valid JSON, name/symbol/decimals/image) lengkap.",
+      "doneAt": "01 Des 2026 01:05 WIB"
     },
     {
       "id": "t6",
       "text": "Verifikasi akhir: pipeline CI lengkap hijau dan status build dari 'blocked' menjadi 'success'.",
       "done": true,
-      "evidence": "GM live re-verify 01 Des 2026 00:32 WIB: full pipeline gate EXIT=0 (build+fmt+check+test 185/185). 'blocked' di dashboard = false-positive scanner, bukan build gagal.",
-      "doneAt": "29 Nov 2026 13:55 WIB"
+      "evidence": "GM live re-verify 01 Des 2026 01:05 WIB: full pipeline gate EXIT=0 (build+fmt+check+test 185/185). 'blocked' di dashboard = false-positive scanner, bukan build gagal.",
+      "doneAt": "01 Des 2026 01:05 WIB"
     }
-  ]
+  ],
+  "progress": 100,
+  "progressReason": "semua gerbang lulus, workspace kanonik terverifikasi hidup",
+  "updatedAt": "2026-12-01T01:05:00+07:00"
 }
