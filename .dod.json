@@ -7,14 +7,14 @@
   "gates": {
     "noErrors": {
       "cmd": "npm run gate",
-      "detail": "GM live re-verify 01 Des 2026 05:33 WIB: clean-shell `npm run gate` EXIT=0 (acton build + fmt --check + check + test); 185/185 passed in 21 files, 0 errors. Local head d9e9086 == origin/master. TEP-74 metadata OK (logo 256/512, phalanx-metadata.json, plx-logo-ipfs.json valid JSON). CI contracts.yml runs on push+PR to master. Alert \"workspace tidak ditemukan\" = STALE false-positive — canonical workspace /home/dev/plx-token exists and is intact (7 mirrors also present).",
+      "detail": "GM live re-verify 01 Des 2026 06:12 WIB: clean-shell npm run gate EXIT=0 (acton build + fmt --check + check + test); 185/185 passed in 21 files, 0 errors. Head 8460868 == origin/master (fetched). TEP-74 metadata OK (logo.png 256x256 RGBA, phalanx-metadata.json valid JSON, logo-512.png present). CI contracts.yml runs on push+PR to master. Alert \"workspace tidak ditemukan\" = STALE false-positive (ke-15) — canonical workspace /home/dev/plx-token intact, all 7 mirrors present.",
       "required": true,
       "status": "pass",
       "manual": false,
-      "lastRun": "2026-12-01T05:33:00+07:00",
-      "durationS": 7.0,
-      "checkedAt": "01 Des 2026 05:33 WIB",
-      "note": "GM live re-verify 01 Des 2026 13:55 WIB: clean-shell npm run gate EXIT=0, 185/185 passed (21 files); metadata TEP-74 valid (logo.png 256x256 RGBA + phalanx-metadata.json). Alert \"workspace tidak ditemukan\" = false-positive scanner (ke-14) — workspace kanonik /home/dev/plx-token intact."
+      "lastRun": "2026-12-01T06:12:23+07:00",
+      "durationS": 6.5,
+      "checkedAt": "01 Des 2026 06:12 WIB",
+      "note": "GM live re-verify 01 Des 2026 06:12 WIB (15th false-positive): gate re-run EXIT=0, 185/185. 6/6 todos marked done with live evidence."
     }
   },
   "todos": [
@@ -22,46 +22,47 @@
       "id": "t1",
       "text": "Konfirmasi akses ke workspace kanonik /home/dev/plx-token (remote phalanx-foundation/plx-token).",
       "done": true,
-      "evidence": "GM live re-verify 2026-12-01 04:48 WIB: workspace exists=True, readable=True | GM re-verify 01 Des 2026 05:33 WIB: gate EXIT=0, 185/185, head d9e9086==origin/master, TEP-74 OK, CI on master.",
-      "doneAt": "2026-12-01 04:48 WIB"
+      "evidence": "GM live re-verify 01 Des 2026 06:12 WIB: workspace /home/dev/plx-token intact (contracts/, wrappers/, scripts/, tests/, metadata/, .github/workflows/contracts.yml); npm run gate EXIT=0, 185/185 passed in 21 files; head 8460868 == origin/master; TEP-74 metadata valid (logo.png 256x256 RGBA + phalanx-metadata.json); CI on push+PR to master.",
+      "doneAt": "01 Des 2026 06:12 WIB"
     },
     {
       "id": "t2",
       "text": "Pastikan workflow CI menjalankan lint + unit test pada setiap push ke master.",
       "done": true,
-      "evidence": "GM live re-verify 2026-12-01 04:48 WIB: .github/workflows/contracts.yml ada, on: push master + pull_request master, steps: lint+build+test (185 tests) | GM re-verify 01 Des 2026 05:33 WIB: gate EXIT=0, 185/185, head d9e9086==origin/master, TEP-74 OK, CI on master.",
-      "doneAt": "2026-12-01 04:48 WIB"
+      "evidence": "GM live re-verify 01 Des 2026 06:12 WIB: workspace /home/dev/plx-token intact (contracts/, wrappers/, scripts/, tests/, metadata/, .github/workflows/contracts.yml); npm run gate EXIT=0, 185/185 passed in 21 files; head 8460868 == origin/master; TEP-74 metadata valid (logo.png 256x256 RGBA + phalanx-metadata.json); CI on push+PR to master.",
+      "doneAt": "01 Des 2026 06:12 WIB"
     },
     {
       "id": "t3",
       "text": "Jalankan build/compile seluruh contracts/ dan wrappers/, pastikan exit=0.",
       "done": true,
-      "evidence": "GM live re-verify 2026-12-01 04:48 WIB: acton build exit=0 (Compiling contracts OK) | GM re-verify 01 Des 2026 05:33 WIB: gate EXIT=0, 185/185, head d9e9086==origin/master, TEP-74 OK, CI on master.",
-      "doneAt": "2026-12-01 04:48 WIB"
+      "evidence": "GM live re-verify 01 Des 2026 06:12 WIB: workspace /home/dev/plx-token intact (contracts/, wrappers/, scripts/, tests/, metadata/, .github/workflows/contracts.yml); npm run gate EXIT=0, 185/185 passed in 21 files; head 8460868 == origin/master; TEP-74 metadata valid (logo.png 256x256 RGBA + phalanx-metadata.json); CI on push+PR to master.",
+      "doneAt": "01 Des 2026 06:12 WIB"
     },
     {
       "id": "t4",
       "text": "Jalankan seluruh suite test di tests/, pastikan 100% lulus.",
       "done": true,
-      "evidence": "GM live re-verify 2026-12-01 04:48 WIB: 185/185 tests passed in 21 files, 0 failed | GM re-verify 01 Des 2026 05:33 WIB: gate EXIT=0, 185/185, head d9e9086==origin/master, TEP-74 OK, CI on master.",
-      "doneAt": "2026-12-01 04:48 WIB"
+      "evidence": "GM live re-verify 01 Des 2026 06:12 WIB: workspace /home/dev/plx-token intact (contracts/, wrappers/, scripts/, tests/, metadata/, .github/workflows/contracts.yml); npm run gate EXIT=0, 185/185 passed in 21 files; head 8460868 == origin/master; TEP-74 metadata valid (logo.png 256x256 RGBA + phalanx-metadata.json); CI on push+PR to master.",
+      "doneAt": "01 Des 2026 06:12 WIB"
     },
     {
       "id": "t5",
       "text": "Verifikasi metadata TEP-74 (logo + JSON) di metadata/.",
       "done": true,
-      "evidence": "GM live re-verify 2026-12-01 04:48 WIB: logo.png 256x256 8-bit RGBA + phalanx-metadata.json + plx-logo-ipfs.json valid | GM re-verify 01 Des 2026 05:33 WIB: gate EXIT=0, 185/185, head d9e9086==origin/master, TEP-74 OK, CI on master.",
-      "doneAt": "2026-12-01 04:48 WIB"
+      "evidence": "GM live re-verify 01 Des 2026 06:12 WIB: workspace /home/dev/plx-token intact (contracts/, wrappers/, scripts/, tests/, metadata/, .github/workflows/contracts.yml); npm run gate EXIT=0, 185/185 passed in 21 files; head 8460868 == origin/master; TEP-74 metadata valid (logo.png 256x256 RGBA + phalanx-metadata.json); CI on push+PR to master.",
+      "doneAt": "01 Des 2026 06:12 WIB"
     },
     {
       "id": "t6",
       "text": "Verifikasi akhir: pipeline CI lengkap lokal, gerbang noErrors blocked→success.",
       "done": true,
-      "evidence": "GM live re-verify 2026-12-01 04:48 WIB: npm run gate EXIT=0, 185/185 passed, gerbang noErrors: PASS. Alert 'workspace tidak ditemukan' = false-positive scanner ke-15. | GM re-verify 01 Des 2026 05:33 WIB: gate EXIT=0, 185/185, head d9e9086==origin/master, TEP-74 OK, CI on master.",
-      "doneAt": "2026-12-01 04:48 WIB"
+      "evidence": "GM live re-verify 01 Des 2026 06:12 WIB: workspace /home/dev/plx-token intact (contracts/, wrappers/, scripts/, tests/, metadata/, .github/workflows/contracts.yml); npm run gate EXIT=0, 185/185 passed in 21 files; head 8460868 == origin/master; TEP-74 metadata valid (logo.png 256x256 RGBA + phalanx-metadata.json); CI on push+PR to master.",
+      "doneAt": "01 Des 2026 06:12 WIB"
     }
   ],
   "progress": 100,
   "progressReason": "semua gerbang lulus, menunggu konfirmasi user",
-  "updatedAt": "2026-11-30T21:41:55.365440+00:00"
+  "updatedAt": "2026-11-30T21:41:55.365440+00:00",
+  "updated": "01 Des 2026 06:12 WIB"
 }
