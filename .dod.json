@@ -11,10 +11,10 @@
       "required": true,
       "status": "pass",
       "manual": false,
-      "lastRun": "2026-12-02T16:42:38.279407+00:00",
+      "lastRun": "2026-12-02T18:02:12+00:00",
       "durationS": 7.4,
-      "checkedAt": "02 Dec 2026 23:42 WIB (WIB GMT+7, 16:42 UTC)",
-      "note": "GM live re-verify 02 Dec 2026 23:42 WIB (WIB GMT+7, 16:42 UTC): workspace /home/dev/plx-token intact (contracts/, wrappers/, scripts/, tests/, metadata/, .github/workflows/contracts.yml). Gate noErrors live rerun (npm run gate: build, fmt --check, check, test) EXIT=0 — 185/185 passed in 21 files. CI push+PR ke master aktif. TEP-74: phalanx-metadata.json valid (name=Phalanx, symbol=PLX, decimals=9), logo.png + 6 asset pendukung ada. Head lokal == origin/master. Alert 'workspace tidak ditemukan' STALE (20th verify). DoD 100%."
+      "checkedAt": "03 Dec 2026 01:02 WIB (WIB GMT+7, 18:02 UTC)",
+      "note": "GM live re-verify 03 Dec 2026 01:02 WIB (18:02 UTC): workspace /home/dev/plx-token intact (contracts/, wrappers/, scripts/, tests/, metadata/, .github/workflows/contracts.yml). Gate noErrors live rerun (npm run gate: build, fmt --check, check, test) EXIT=0 - 185/185 passed in 21 files. CI push+PR ke master aktif. TEP-74: phalanx-metadata.json valid (name=Phalanx, symbol=PLX, decimals=9), logo.png + 6 asset pendukung ada. Head lokal == origin/master. Alert workspace-tidak-ditemukan STALE (22nd verify). DoD 100%."
     },
     "build": {
       "cmd": "python3 -m compileall -q -x '(^|/)(venv|\\.venv|node_modules|__pycache__|\\.git|dist)/' .",
@@ -39,42 +39,48 @@
       "text": "Konfirmasi akses ke workspace kanonik /home/dev/plx-token (remote phalanx-foundation/plx-token).",
       "done": true,
       "evidence": "GM live re-verify 02 Des 2026 22:12 WIB (WIB GMT+7, 15:12 UTC): workspace /home/dev/plx-token intact (contracts/, wrappers/, scripts/, tests/, metadata/, .github/workflows/contracts.yml). Gate noErrors dijalankan langkah demi langkah: build EXIT=0, fmt --check EXIT=0, check EXIT=0, test EXIT=0 — 185/185 passed in 21 files. compileall EXIT=0. CI push+PR ke master ada. TEP-74: phalanx-metadata.json valid (name=Phalanx, symbol=PLX, decimals=9), logo URL https://plx.foundation/plx-logo.png HTTP 200 image/png. Head lokal == origin/master (81501a3). Alert 'blocked (workspace tidak ditemukan)' = STALE — workspace tidak hilang, tidak ada perubahan sejak verify 18.",
-      "doneAt": "02 Des 2026 22:12 WIB (WIB GMT+7, 15:12 UTC)"
+      "doneAt": "02 Des 2026 22:12 WIB (WIB GMT+7, 15:12 UTC)",
+      "status": "done"
     },
     {
       "id": "t2",
       "text": "Pastikan workflow CI menjalankan lint + unit test pada setiap push ke master.",
       "done": true,
       "evidence": "GM live re-verify 02 Des 2026 22:12 WIB (WIB GMT+7, 15:12 UTC): workspace /home/dev/plx-token intact (contracts/, wrappers/, scripts/, tests/, metadata/, .github/workflows/contracts.yml). Gate noErrors dijalankan langkah demi langkah: build EXIT=0, fmt --check EXIT=0, check EXIT=0, test EXIT=0 — 185/185 passed in 21 files. compileall EXIT=0. CI push+PR ke master ada. TEP-74: phalanx-metadata.json valid (name=Phalanx, symbol=PLX, decimals=9), logo URL https://plx.foundation/plx-logo.png HTTP 200 image/png. Head lokal == origin/master (81501a3). Alert 'blocked (workspace tidak ditemukan)' = STALE — workspace tidak hilang, tidak ada perubahan sejak verify 18.",
-      "doneAt": "02 Des 2026 22:12 WIB (WIB GMT+7, 15:12 UTC)"
+      "doneAt": "02 Des 2026 22:12 WIB (WIB GMT+7, 15:12 UTC)",
+      "status": "done"
     },
     {
       "id": "t3",
       "text": "Jalankan build/compile seluruh contracts/ dan wrappers/, pastikan exit=0.",
       "done": true,
       "evidence": "GM live re-verify 02 Des 2026 22:12 WIB (WIB GMT+7, 15:12 UTC): workspace /home/dev/plx-token intact (contracts/, wrappers/, scripts/, tests/, metadata/, .github/workflows/contracts.yml). Gate noErrors dijalankan langkah demi langkah: build EXIT=0, fmt --check EXIT=0, check EXIT=0, test EXIT=0 — 185/185 passed in 21 files. compileall EXIT=0. CI push+PR ke master ada. TEP-74: phalanx-metadata.json valid (name=Phalanx, symbol=PLX, decimals=9), logo URL https://plx.foundation/plx-logo.png HTTP 200 image/png. Head lokal == origin/master (81501a3). Alert 'blocked (workspace tidak ditemukan)' = STALE — workspace tidak hilang, tidak ada perubahan sejak verify 18.",
-      "doneAt": "02 Des 2026 22:12 WIB (WIB GMT+7, 15:12 UTC)"
+      "doneAt": "02 Des 2026 22:12 WIB (WIB GMT+7, 15:12 UTC)",
+      "status": "done"
     },
     {
       "id": "t4",
       "text": "Jalankan seluruh suite test di tests/, pastikan 100% lulus.",
       "done": true,
       "evidence": "GM live re-verify 02 Des 2026 22:12 WIB (WIB GMT+7, 15:12 UTC): workspace /home/dev/plx-token intact (contracts/, wrappers/, scripts/, tests/, metadata/, .github/workflows/contracts.yml). Gate noErrors dijalankan langkah demi langkah: build EXIT=0, fmt --check EXIT=0, check EXIT=0, test EXIT=0 — 185/185 passed in 21 files. compileall EXIT=0. CI push+PR ke master ada. TEP-74: phalanx-metadata.json valid (name=Phalanx, symbol=PLX, decimals=9), logo URL https://plx.foundation/plx-logo.png HTTP 200 image/png. Head lokal == origin/master (81501a3). Alert 'blocked (workspace tidak ditemukan)' = STALE — workspace tidak hilang, tidak ada perubahan sejak verify 18.",
-      "doneAt": "02 Des 2026 22:12 WIB (WIB GMT+7, 15:12 UTC)"
+      "doneAt": "02 Des 2026 22:12 WIB (WIB GMT+7, 15:12 UTC)",
+      "status": "done"
     },
     {
       "id": "t5",
       "text": "Verifikasi metadata TEP-74 (logo + JSON) di metadata/.",
       "done": true,
       "evidence": "GM live re-verify 02 Des 2026 22:12 WIB (WIB GMT+7, 15:12 UTC): workspace /home/dev/plx-token intact (contracts/, wrappers/, scripts/, tests/, metadata/, .github/workflows/contracts.yml). Gate noErrors dijalankan langkah demi langkah: build EXIT=0, fmt --check EXIT=0, check EXIT=0, test EXIT=0 — 185/185 passed in 21 files. compileall EXIT=0. CI push+PR ke master ada. TEP-74: phalanx-metadata.json valid (name=Phalanx, symbol=PLX, decimals=9), logo URL https://plx.foundation/plx-logo.png HTTP 200 image/png. Head lokal == origin/master (81501a3). Alert 'blocked (workspace tidak ditemukan)' = STALE — workspace tidak hilang, tidak ada perubahan sejak verify 18.",
-      "doneAt": "02 Des 2026 22:12 WIB (WIB GMT+7, 15:12 UTC)"
+      "doneAt": "02 Des 2026 22:12 WIB (WIB GMT+7, 15:12 UTC)",
+      "status": "done"
     },
     {
       "id": "t6",
       "text": "Verifikasi akhir: pipeline CI lengkap lokal, gerbang noErrors blocked→success.",
       "done": true,
       "evidence": "GM live re-verify 02 Des 2026 22:12 WIB (WIB GMT+7, 15:12 UTC): workspace /home/dev/plx-token intact (contracts/, wrappers/, scripts/, tests/, metadata/, .github/workflows/contracts.yml). Gate noErrors dijalankan langkah demi langkah: build EXIT=0, fmt --check EXIT=0, check EXIT=0, test EXIT=0 — 185/185 passed in 21 files. compileall EXIT=0. CI push+PR ke master ada. TEP-74: phalanx-metadata.json valid (name=Phalanx, symbol=PLX, decimals=9), logo URL https://plx.foundation/plx-logo.png HTTP 200 image/png. Head lokal == origin/master (81501a3). Alert 'blocked (workspace tidak ditemukan)' = STALE — workspace tidak hilang, tidak ada perubahan sejak verify 18.",
-      "doneAt": "02 Des 2026 22:12 WIB (WIB GMT+7, 15:12 UTC)"
+      "doneAt": "02 Des 2026 22:12 WIB (WIB GMT+7, 15:12 UTC)",
+      "status": "done"
     }
   ],
   "progress": 95,
