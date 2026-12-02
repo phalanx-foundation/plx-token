@@ -28,7 +28,7 @@ from __future__ import annotations
 import json
 import os
 import sys
-from datetime import date, datetime, timedelta, timezone
+from datetime import date, datetime, timezone
 from pathlib import Path
 from typing import Any
 
@@ -211,11 +211,11 @@ def _render_pack(target: dict[str, Any]) -> str:
         "",
         "## Copy this into the platform form",
         "",
-        f"Project: Phalanx (PLX)",
-        f"Site: https://plx.foundation",
-        f"GitHub: https://github.com/phalanx-foundation/plx-token",
-        f"Minter: `EQCbaUJqiRIuw5U-A_tUYTK4mdH0L37oFMvxeMEDGE5nVfLS`",
-        f"Ston.fi pool: `EQAm-5HxQpfQl8_lqyvax4AEPS9LXp6rE8AFr35hcfRPyZTq`",
+        "Project: Phalanx (PLX)",
+        "Site: https://plx.foundation",
+        "GitHub: https://github.com/phalanx-foundation/plx-token",
+        "Minter: `EQCbaUJqiRIuw5U-A_tUYTK4mdH0L37oFMvxeMEDGE5nVfLS`",
+        "Ston.fi pool: `EQAm-5HxQpfQl8_lqyvax4AEPS9LXp6rE8AFr35hcfRPyZTq`",
         "",
         "### Pitch",
         "No-code audited Jetton deployer & launchpad on TON. Deploy a full-feature Token in 5 minutes "
