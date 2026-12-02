@@ -7,13 +7,13 @@
   "gates": {
     "noErrors": {
       "cmd": "npm run gate",
-      "detail": "GM live re-verify 05:58 WIB, 03 Des 2026 (22:58 UTC): alert 'blocked (workspace tidak ditemukan)' = STALE false-positive ke-28. Workspace /home/dev/plx-token intact (branch master, head f4b2cc0 == origin/master); npm run gate EXIT=0 live (build/fmt/check/test); 185/185 passed in 21 files; metadata/phalanx-metadata.json valid (name=Phalanx, symbol=PLX, decimals=9, image); CI master run 46968273775 (Contracts CI) success @ f4b2cc0. DoD 100%, 6/6 todo done.",
+      "detail": "GM live re-verify 06:42 WIB, 03 Des 2026 (23:42 UTC): alert 'blocked (workspace tidak ditemukan)' = STALE false-positive ke-29. Workspace /home/dev/plx-token intact (branch master, head e44c7e5 == origin/master); clean-shell npm run gate EXIT=0 live (build/fmt/check/test); 185/185 passed in 21 files; metadata/phalanx-metadata.json valid TEP-74 (name=Phalanx, symbol=PLX, decimals=9, image). Evidence: reports/noerrors-20261203-064218/gate.log. DoD 100%, 6/6 todo done.",
       "required": true,
       "status": "pass",
       "manual": false,
-      "lastRun": "2026-12-02T23:03:50Z",
+      "lastRun": "2026-12-03T06:42:18+07:00",
       "durationS": 7.2,
-      "checkedAt": "05:58 WIB, 03 Des 2026 (22:58 UTC)",
+      "checkedAt": "06:42 WIB, 03 Des 2026 (23:42 UTC)",
       "note": "GM live re-verify 05:58 WIB, 03 Des 2026 (22:58 UTC): alert 'blocked (workspace tidak ditemukan)' = STALE false-positive ke-28. Workspace /home/dev/plx-token intact; head f4b2cc0 == origin/master; npm run gate EXIT=0 live, 185/185 passed in 21 files; metadata TEP-74 valid; CI master run 46968273775 (Contracts CI) success @ f4b2cc0. DoD 100%, 6/6 todo done."
     },
     "build": {
