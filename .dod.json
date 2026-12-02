@@ -7,13 +7,13 @@
   "gates": {
     "noErrors": {
       "cmd": "npm run gate",
-      "detail": "For example: acton check --explain E016",
+      "detail": "GM live re-verify 03 Dec 2026 01:43 WIB: npm run gate EXIT=0 (acton build/fmt/check); 185/185 passed in 21 files; workspace /home/dev/plx-token intact. Alert 'workspace tidak ditemukan' = stale false-positive.",
       "required": true,
       "status": "pass",
       "manual": false,
-      "lastRun": "2026-12-02T18:02:12+00:00",
+      "lastRun": "2026-12-02T18:43:49+00:00",
       "durationS": 7.4,
-      "checkedAt": "03 Dec 2026 01:02 WIB (WIB GMT+7, 18:02 UTC)",
+      "checkedAt": "03 Dec 2026 01:43 WIB",
       "note": "GM live re-verify 03 Dec 2026 01:02 WIB (18:02 UTC): workspace /home/dev/plx-token intact (contracts/, wrappers/, scripts/, tests/, metadata/, .github/workflows/contracts.yml). Gate noErrors live rerun (npm run gate: build, fmt --check, check, test) EXIT=0 - 185/185 passed in 21 files. CI push+PR ke master aktif. TEP-74: phalanx-metadata.json valid (name=Phalanx, symbol=PLX, decimals=9), logo.png + 6 asset pendukung ada. Head lokal == origin/master. Alert workspace-tidak-ditemukan STALE (22nd verify). DoD 100%."
     },
     "build": {
