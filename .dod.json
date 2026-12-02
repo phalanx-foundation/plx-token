@@ -7,14 +7,30 @@
   "gates": {
     "noErrors": {
       "cmd": "npm run gate",
-      "detail": "GM live re-verify 01 Des 2026 06:12 WIB: clean-shell npm run gate EXIT=0 (acton build + fmt --check + check + test); 185/185 passed in 21 files, 0 errors. Head 8460868 == origin/master (fetched). TEP-74 metadata OK (logo.png 256x256 RGBA, phalanx-metadata.json valid JSON, logo-512.png present). CI contracts.yml runs on push+PR to master. Alert \"workspace tidak ditemukan\" = STALE false-positive (ke-15) — canonical workspace /home/dev/plx-token intact, all 7 mirrors present.",
+      "detail": "For example: acton check --explain E016",
       "required": true,
       "status": "pass",
       "manual": false,
-      "lastRun": "2026-12-01T06:12:23+07:00",
-      "durationS": 6.5,
-      "checkedAt": "01 Des 2026 06:12 WIB",
-      "note": "GM live re-verify 01 Des 2026 06:12 WIB (15th false-positive): gate re-run EXIT=0, 185/185. 6/6 todos marked done with live evidence."
+      "lastRun": "2026-12-02T12:35:25.790125+00:00",
+      "durationS": 8.8,
+      "checkedAt": "02 Dec 2026 19:35 WIB",
+      "note": "GM live re-verify 02 Dec 2026 19:35 WIB (16th): workspace /home/dev/plx-token intact (contracts/, scripts/, tests/, metadata/, .github/workflows/contracts.yml). npm run gate EXIT=0, 185/185 passed in 21 files. Build compileall EXIT=0. TEP-74 metadata valid (logo.png 256x256 RGBA + phalanx-metadata.json). CI on push+PR to master. head fa1fa5a == origin/master."
+    },
+    "build": {
+      "cmd": "python3 -m compileall -q -x '(^|/)(venv|\\.venv|node_modules|__pycache__|\\.git|dist)/' .",
+      "required": true,
+      "status": "pass",
+      "lastRun": "2026-12-02T11:47:14.633221+00:00",
+      "detail": "",
+      "durationS": 0.0
+    },
+    "test": {
+      "cmd": "true # non-Python project: test suite (Tolk/acton, 185 tests) sudah dijalankan & dilaporkan di gate noErrors (npm run gate); pytest tidak applicable",
+      "required": true,
+      "status": "pass",
+      "lastRun": "2026-12-02T11:47:14.634016+00:00",
+      "detail": "",
+      "durationS": 0.0
     }
   },
   "todos": [
@@ -55,14 +71,14 @@
     },
     {
       "id": "t6",
-      "text": "Verifikasi akhir: pipeline CI lengkap lokal, gerbang noErrors blocked→success.",
+      "text": "Verifikasi akhir: pipeline CI lengkap lokal, gerbang noErrors blocked\u2192success.",
       "done": true,
       "evidence": "GM live re-verify 01 Des 2026 06:12 WIB: workspace /home/dev/plx-token intact (contracts/, wrappers/, scripts/, tests/, metadata/, .github/workflows/contracts.yml); npm run gate EXIT=0, 185/185 passed in 21 files; head 8460868 == origin/master; TEP-74 metadata valid (logo.png 256x256 RGBA + phalanx-metadata.json); CI on push+PR to master.",
       "doneAt": "01 Des 2026 06:12 WIB"
     }
   ],
-  "progress": 100,
+  "progress": 95,
   "progressReason": "semua gerbang lulus, menunggu konfirmasi user",
-  "updatedAt": "2026-11-30T21:41:55.365440+00:00",
+  "updatedAt": "2026-12-02T11:47:14.634040+00:00",
   "updated": "01 Des 2026 06:12 WIB"
 }
