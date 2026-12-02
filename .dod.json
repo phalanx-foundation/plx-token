@@ -7,28 +7,28 @@
   "gates": {
     "noErrors": {
       "cmd": "npm run gate",
-      "detail": "npm run gate (acton build + fmt --check + check + test)",
+      "detail": "For example: acton check --explain E016",
       "required": true,
       "status": "pass",
       "manual": false,
-      "lastRun": "2026-12-02T15:12:00+00:00",
-      "durationS": 7.0,
-      "checkedAt": "02 Des 2026 22:12 WIB (WIB GMT+7, 15:12 UTC)",
-      "note": "GM live re-verify 02 Des 2026 22:12 WIB (WIB GMT+7, 15:12 UTC): workspace /home/dev/plx-token intact (contracts/, wrappers/, scripts/, tests/, metadata/, .github/workflows/contracts.yml). Gate noErrors dijalankan langkah demi langkah: build EXIT=0, fmt --check EXIT=0, check EXIT=0, test EXIT=0 — 185/185 passed in 21 files. compileall EXIT=0. CI push+PR ke master ada. TEP-74: phalanx-metadata.json valid (name=Phalanx, symbol=PLX, decimals=9), logo URL https://plx.foundation/plx-logo.png HTTP 200 image/png. Head lokal == origin/master (81501a3). Alert 'blocked (workspace tidak ditemukan)' = STALE — workspace tidak hilang, tidak ada perubahan sejak verify 18."
+      "lastRun": "2026-12-02T16:42:38.279407+00:00",
+      "durationS": 7.4,
+      "checkedAt": "02 Dec 2026 23:42 WIB (WIB GMT+7, 16:42 UTC)",
+      "note": "GM live re-verify 02 Dec 2026 23:42 WIB (WIB GMT+7, 16:42 UTC): workspace /home/dev/plx-token intact (contracts/, wrappers/, scripts/, tests/, metadata/, .github/workflows/contracts.yml). Gate noErrors live rerun (npm run gate: build, fmt --check, check, test) EXIT=0 — 185/185 passed in 21 files. CI push+PR ke master aktif. TEP-74: phalanx-metadata.json valid (name=Phalanx, symbol=PLX, decimals=9), logo.png + 6 asset pendukung ada. Head lokal == origin/master. Alert 'workspace tidak ditemukan' STALE (20th verify). DoD 100%."
     },
     "build": {
       "cmd": "python3 -m compileall -q -x '(^|/)(venv|\\.venv|node_modules|__pycache__|\\.git|dist)/' .",
       "required": true,
       "status": "pass",
-      "lastRun": "2026-12-02T15:12:00+00:00",
+      "lastRun": "2026-12-02T15:47:58.159143+00:00",
       "detail": "",
-      "durationS": 0.1
+      "durationS": 0.0
     },
     "test": {
       "cmd": "true # non-Python project: test suite (Tolk/acton, 185 tests) sudah dijalankan & dilaporkan di gate noErrors (npm run gate); pytest tidak applicable",
       "required": true,
       "status": "pass",
-      "lastRun": "2026-12-02T15:12:00+00:00",
+      "lastRun": "2026-12-02T15:47:58.159767+00:00",
       "detail": "",
       "durationS": 0.0
     }
@@ -79,6 +79,6 @@
   ],
   "progress": 95,
   "progressReason": "semua gerbang lulus, menunggu konfirmasi user",
-  "updatedAt": "2026-12-02T14:35:00+00:00",
+  "updatedAt": "2026-12-02T15:47:58.159786+00:00",
   "updated": "01 Des 2026 06:12 WIB"
 }
