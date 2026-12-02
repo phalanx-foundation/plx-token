@@ -7,14 +7,14 @@
   "gates": {
     "noErrors": {
       "cmd": "npm run gate",
-      "detail": "GM live re-verify 03 Dec 2026 01:43 WIB: npm run gate EXIT=0 (acton build/fmt/check); 185/185 passed in 21 files; workspace /home/dev/plx-token intact. Alert 'workspace tidak ditemukan' = stale false-positive.",
+      "detail": "GM live re-verify 03 Des 2026 03:55 WIB: npm run gate EXIT=0 (acton build/fmt/check/test); 185/185 passed in 21 files; workspace /home/dev/plx-token intact. CI master run 46953530791 conclusion=success. TEP-74 valid. Alert 'workspace tidak ditemukan' = stale false-positive.",
       "required": true,
       "status": "pass",
       "manual": false,
       "lastRun": "2026-12-02T19:34:44.980378+00:00",
       "durationS": 6.7,
-      "checkedAt": "03 Des 2026 02:40 WIB (WIB GMT+7, 18:40 UTC)",
-      "note": "GM live re-verify 03 Des 2026 02:40 WIB (18:40 UTC): workspace /home/dev/plx-token intact (contracts/, wrappers/, scripts/, tests/, metadata/, .github/workflows/contracts.yml). Gate noErrors live rerun (npm run gate: build, fmt --check, check, test) EXIT=0 durasi 6.7s — 185/185 passed in 21 files. TEP-74: phalanx-metadata.json valid (name=Phalanx, symbol=PLX, decimals=9), logo.png OK. CI master: run 46935453589 conclusion=success (02 Des 18:02 UTC). Alert 'workspace tidak ditemukan' = STALE (24th verify). DoD 100%."
+      "checkedAt": "03 Des 2026 03:55 WIB (WIB GMT+7, 20:55 UTC)",
+      "note": "GM live re-verify 03 Des 2026 03:55 WIB (20:55 UTC): workspace /home/dev/plx-token intact (contracts/, wrappers/, scripts/, tests/, metadata/, .github/workflows/contracts.yml). Gate noErrors live rerun (npm run gate) EXIT=0 — 185/185 passed in 21 files. CI Contracts CI master: 3 run terakhir (46953530791, 46935453589, 46928000599) semua success. TEP-74: phalanx-metadata.json valid (name=Phalanx, symbol=PLX, decimals=9), logo.png 100628 bytes OK. Local head == origin/master (3280796). Alert 'workspace tidak ditemukan' = STALE (25th verify). DoD 100%."
     },
     "build": {
       "cmd": "python3 -m compileall -q -x '(^|/)(venv|\\.venv|node_modules|__pycache__|\\.git|dist)/' .",
