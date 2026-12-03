@@ -11,10 +11,11 @@
       "required": true,
       "status": "pass",
       "manual": false,
-      "lastRun": "2026-12-03T06:04:53.607913+00:00",
+      "lastRun": "2026-12-03T13:43:21.919294+07:00",
       "durationS": 6.8,
       "checkedAt": "03 Dec 2026 13:04 WIB",
-      "note": "GM live re-verify 03 Dec 2026 13:04 WIB (post-alert ke-33): workspace /home/dev/plx-token intact (head 63a27e6 == origin/master, clean tree). npm run gate EXIT=0 LIVE: acton build OK, fmt --check OK, check 0 errors, 185/185 tests passed in 21 files. metadata TEP-74 valid (phalanx-metadata.json: name=Phalanx symbol=PLX decimals=9; plx-logo-ipfs.json OK). CI contracts.yml on push master: 3 last runs success. Alert 'blocked (workspace tidak ditemukan)' = stale false positive scanner."
+      "note": "GM live re-verify 03 Dec 2026 13:04 WIB (post-alert ke-33): workspace /home/dev/plx-token intact (head 63a27e6 == origin/master, clean tree). npm run gate EXIT=0 LIVE: acton build OK, fmt --check OK, check 0 errors, 185/185 tests passed in 21 files. metadata TEP-74 valid (phalanx-metadata.json: name=Phalanx symbol=PLX decimals=9; plx-logo-ipfs.json OK). CI contracts.yml on push master: 3 last runs success. Alert 'blocked (workspace tidak ditemukan)' = stale false positive scanner.",
+      "lastReport": "reports/noerrors-20261203-163000/gate.log"
     },
     "build": {
       "cmd": "python3 -m compileall -q -x '(^|/)(venv|\\.venv|node_modules|__pycache__|\\.git|dist)/' .",
