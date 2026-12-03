@@ -7,14 +7,14 @@
   "gates": {
     "noErrors": {
       "cmd": "npm run gate",
-      "detail": "GM live re-verify 06:42 WIB, 03 Des 2026 (23:42 UTC): alert 'blocked (workspace tidak ditemukan)' = STALE false-positive ke-29. Workspace /home/dev/plx-token intact (branch master, head e44c7e5 == origin/master); clean-shell npm run gate EXIT=0 live (build/fmt/check/test); 185/185 passed in 21 files; metadata/phalanx-metadata.json valid TEP-74 (name=Phalanx, symbol=PLX, decimals=9, image). Evidence: reports/noerrors-20261203-064218/gate.log. DoD 100%, 6/6 todo done.",
+      "detail": "GM live re-verify 07:22 WIB, 03 Des 2026: alert 'blocked (workspace tidak ditemukan)' = STALE false-positive ke-30. Workspace /home/dev/plx-token intact (branch master, head 5dd41ea); clean-shell npm run gate EXIT=0 live (build/fmt/check/test); 185/185 passed in 21 files; metadata/phalanx-metadata.json valid TEP-74 (name=Phalanx, symbol=PLX, decimals=9, image). Evidence: reports/noerrors-20261203-072245/gate.log. DoD 100%, 6/6 todo done.",
       "required": true,
       "status": "pass",
       "manual": false,
-      "lastRun": "2026-12-03T06:42:18+07:00",
-      "durationS": 7.2,
-      "checkedAt": "06:42 WIB, 03 Des 2026 (23:42 UTC)",
-      "note": "GM live re-verify 05:58 WIB, 03 Des 2026 (22:58 UTC): alert 'blocked (workspace tidak ditemukan)' = STALE false-positive ke-28. Workspace /home/dev/plx-token intact; head f4b2cc0 == origin/master; npm run gate EXIT=0 live, 185/185 passed in 21 files; metadata TEP-74 valid; CI master run 46968273775 (Contracts CI) success @ f4b2cc0. DoD 100%, 6/6 todo done."
+      "lastRun": "2026-12-03T07:22:45+07:00",
+      "durationS": 7.0,
+      "checkedAt": "07:22 WIB, 03 Des 2026",
+      "note": "GM live re-verify 06:42 WIB, 03 Des 2026 (23:42 UTC): alert 'blocked (workspace tidak ditemukan)' = STALE false-positive ke-29. Workspace /home/dev/plx-token intact; head e44c7e5; npm run gate EXIT=0 live, 185/185 passed; metadata TEP-74 valid. Evidence: reports/noerrors-20261203-064218/gate.log."
     },
     "build": {
       "cmd": "python3 -m compileall -q -x '(^|/)(venv|\\.venv|node_modules|__pycache__|\\.git|dist)/' .",
