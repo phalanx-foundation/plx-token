@@ -7,13 +7,13 @@
   "gates": {
     "noErrors": {
       "cmd": "npm run gate",
-      "detail": "GM live re-verify 07:22 WIB, 03 Des 2026: alert 'blocked (workspace tidak ditemukan)' = STALE false-positive ke-30. Workspace /home/dev/plx-token intact (branch master, head 5dd41ea); clean-shell npm run gate EXIT=0 live (build/fmt/check/test); 185/185 passed in 21 files; metadata/phalanx-metadata.json valid TEP-74 (name=Phalanx, symbol=PLX, decimals=9, image). Evidence: reports/noerrors-20261203-072245/gate.log. DoD 100%, 6/6 todo done.",
+      "detail": "GM live re-verify 03 Des 2026 08:02 WIB (head b719287, branch master == origin/master): env npm run gate EXIT=0 — acton build OK, fmt check OK, acton check 0 errors, 185/185 tests passed in 21 files (log: reports/noerrors-gm-full-20261203.log). Workspace /home/dev/plx-token intact, remote phalanx-foundation/plx-token. Alert \"workspace tidak ditemukan\" = stale scanner false-positive (repeat; ke-5 workspace /home/dev/plx-token tetap ada & lengkap).",
       "required": true,
       "status": "pass",
       "manual": false,
-      "lastRun": "2026-12-03T07:22:45+07:00",
+      "lastRun": "2026-12-03T01:02:06+00:00",
       "durationS": 7.0,
-      "checkedAt": "07:22 WIB, 03 Des 2026",
+      "checkedAt": "03 Des 2026 08:02 WIB",
       "note": "GM live re-verify 06:42 WIB, 03 Des 2026 (23:42 UTC): alert 'blocked (workspace tidak ditemukan)' = STALE false-positive ke-29. Workspace /home/dev/plx-token intact; head e44c7e5; npm run gate EXIT=0 live, 185/185 passed; metadata TEP-74 valid. Evidence: reports/noerrors-20261203-064218/gate.log."
     },
     "build": {
