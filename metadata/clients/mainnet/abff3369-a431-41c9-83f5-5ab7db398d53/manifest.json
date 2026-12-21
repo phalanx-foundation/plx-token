@@ -1,0 +1,18 @@
+{
+  "contract_source": "https://github.com/phalanx-foundation/plx-token/tree/master/contracts",
+  "decimals": 9,
+  "deployed_at": "2026-12-21T15:49:36.073685+00:00",
+  "deployed_via": "https://plx.foundation",
+  "deployment_id": "abff3369-a431-41c9-83f5-5ab7db398d53",
+  "explorer": "https://tonviewer.com/EQFakeMainnetMinterForListingTest0000000000000000",
+  "github_manifest_path": "metadata/clients/mainnet/abff3369-a431-41c9-83f5-5ab7db398d53/manifest.json",
+  "github_manifest_url": "https://raw.githubusercontent.com/phalanx-foundation/plx-token/master/metadata/clients/mainnet/abff3369-a431-41c9-83f5-5ab7db398d53/manifest.json",
+  "mintable": true,
+  "minter_address": "EQFakeMainnetMinterForListingTest0000000000000000",
+  "name": "Deploy Test",
+  "network": "mainnet",
+  "schema_version": 1,
+  "supply": "1,000,000",
+  "symbol": "DPL",
+  "template": "standard"
+}
