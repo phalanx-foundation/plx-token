@@ -164,8 +164,9 @@ fun onBouncedMessage(in: InMessageBounced) {
     // Bounced release: restore the position and its accounting.
     position.released = false;
     storage.totalLocked += position.amount;
-    val bonusPay = refundedAmount > position.amount ? refundedAmount - position.amount : 0;
-    storage.rewardPool += bonusPay;
+    if (refundedAmount > position.amount) {
+        storage.rewardPool += refundedAmount - position.amount;
+    }
     storage.positions.set(positionId, position.toCell());
     storage.save();
 }

@@ -143,8 +143,9 @@ fun onBouncedMessage(in: InMessageBounced) {
         // Bounced unstake: restore the stake and its accounting.
         stake.active = true;
         storage.totalStaked += stake.stakedAmount;
-        val rewardPay = refundedAmount > stake.stakedAmount ? refundedAmount - stake.stakedAmount : 0;
-        storage.rewardPool += rewardPay;
+        if (refundedAmount > stake.stakedAmount) {
+            storage.rewardPool += refundedAmount - stake.stakedAmount;
+        }
     } else {
         // Bounced claim: restore the reward accounting.
         if (stake.rewardDebt >= refundedAmount) {
