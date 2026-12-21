@@ -122,7 +122,7 @@ fun onBouncedMessage(in: InMessageBounced) {
         return;
     }
     in.bouncedBody.loadUint(64); // queryId
-    in.bouncedBody.loadCoins(); // jettonAmount
+    in.bouncedBody.loadCoins();  // jettonAmount
     val claimant = in.bouncedBody.loadAddress();
 
     // The transfer did not complete: clear the claim so the claimant can retry.

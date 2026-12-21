@@ -172,14 +172,20 @@ get fun `test staking: bounced unstake restores the stake`() {
         bounce: false,
         value: ton("0.2"),
         dest: staking.address,
-        body: UnstakePlx { queryId: 0, stakeId: 0 },
+        body: UnstakePlx {
+            queryId: 0,
+            stakeId: 0,
+        },
     });
     val res = testing.processSingleTraceStep(user.address, unstakeMsg);
 
     // Simulate the jetton transfer bouncing back to the staking contract.
     val outMsg = res.outMessages.at<AskToTransfer>(0);
     val outBody = outMsg.loadBody();
-    val bouncedBody = beginCell().storeUint(0xffffffff, 32).storeSlice(outBody.toCell().beginParse()).endCell();
+    val bouncedBody = beginCell()
+        .storeUint(0xffffffff, 32)
+        .storeSlice(outBody.toCell().beginParse())
+        .endCell();
     val stakingWallet = userWallet(minter, staking.address);
     val bouncedMsg = createMessage({
         bounce: false,

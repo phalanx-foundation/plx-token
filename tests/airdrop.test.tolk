@@ -131,7 +131,11 @@ get fun `test airdrop: bounced claim can be retried`() {
         bounce: false,
         value: ton("0.3"),
         dest: airdrop.address,
-        body: Claim { queryId: 0, amount: AIRDROP_AMOUNT, proof: emptyProof() },
+        body: Claim {
+            queryId: 0,
+            amount: AIRDROP_AMOUNT,
+            proof: emptyProof(),
+        },
     });
     val res = testing.processSingleTraceStep(claimant.address, claimMsg);
     expect(airdrop.isClaimed(claimant.address)).toEqual(true);
@@ -139,7 +143,10 @@ get fun `test airdrop: bounced claim can be retried`() {
     // Simulate the jetton transfer bouncing back to the airdrop contract.
     val outMsg = res.outMessages.at<AskToTransfer>(0);
     val outBody = outMsg.loadBody();
-    val bouncedBody = beginCell().storeUint(0xffffffff, 32).storeSlice(outBody.toCell().beginParse()).endCell();
+    val bouncedBody = beginCell()
+        .storeUint(0xffffffff, 32)
+        .storeSlice(outBody.toCell().beginParse())
+        .endCell();
     val airdropWallet = userWallet(minter, airdrop.address);
     val bouncedMsg = createMessage({
         bounce: false,
