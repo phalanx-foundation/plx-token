@@ -159,3 +159,39 @@ get fun `test staking: unstake after lock period`() {
     val stake = staking.getStake(0)!.load();
     expect(stake.active).toEqual(false);
 }
+
+get fun `test staking: bounced unstake restores the stake`() {
+    val (minter, staking, deployer, user) = setupStaking();
+    val fundRes = fundStakingRewardPool(minter, staking, deployer, REWARD_FUND);
+    expect(fundRes).toHaveSuccessfulTx<TransferNotificationForRecipient>({ to: staking.address });
+    userStakesToContract(minter, staking, user, MIN_LOCK, ONE_MONTH_SEC);
+
+    testing.setNow(1700000000 + ONE_MONTH_SEC + TEST_SECONDS_PER_YEAR / 2);
+
+    val unstakeMsg = createMessage({
+        bounce: false,
+        value: ton("0.2"),
+        dest: staking.address,
+        body: UnstakePlx { queryId: 0, stakeId: 0 },
+    });
+    val res = testing.processSingleTraceStep(user.address, unstakeMsg);
+
+    // Simulate the jetton transfer bouncing back to the staking contract.
+    val outMsg = res.outMessages.at<AskToTransfer>(0);
+    val outBody = outMsg.loadBody();
+    val bouncedBody = beginCell().storeUint(0xffffffff, 32).storeSlice(outBody.toCell().beginParse()).endCell();
+    val stakingWallet = userWallet(minter, staking.address);
+    val bouncedMsg = createMessage({
+        bounce: false,
+        value: ton("0.95"),
+        dest: staking.address,
+        body: bouncedBody,
+    }).bounced();
+    testing.processSingleTraceStep(stakingWallet.address, bouncedMsg);
+
+    // The stake must be restored so the owner can retry.
+    val stake = staking.getStake(0)!.load();
+    expect(stake.active).toEqual(true);
+    val (totalStaked, _, _, _, _) = staking.getStakingData();
+    expect(totalStaked).toEqual(MIN_LOCK);
+}

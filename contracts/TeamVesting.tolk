@@ -23,6 +23,7 @@ struct VestingConfig {
 struct VestingStorage {
     config: Cell<VestingConfig>
     claimedAmount: coins
+    revoked: bool
 }
 
 struct (0x77777701) ClaimVested {
@@ -83,6 +84,9 @@ fun onBouncedMessage(in: InMessageBounced) {
     val refundedAmount = in.bouncedBody.loadCoins();
 
     var storage = lazy VestingStorage.load();
+    if (storage.revoked) {
+        return;
+    }
     if (storage.claimedAmount >= refundedAmount) {
         storage.claimedAmount -= refundedAmount;
     } else {
@@ -97,6 +101,7 @@ fun onInternalMessage(in: InMessage) {
     match (msg) {
         ClaimVested => {
             var storage = lazy VestingStorage.load();
+            assert (!storage.revoked) throw Errors.InvalidOp;
             val cfg = storage.config.load();
             val vested = calculateVestedAmount(
                 cfg.totalAmount,
@@ -117,7 +122,7 @@ fun onInternalMessage(in: InMessage) {
                     queryId: msg.queryId,
                     jettonAmount: unclaimed,
                     transferRecipient: cfg.beneficiary,
-                    sendExcessesTo: in.senderAddress,
+                    sendExcessesTo: contract.getAddress(),
                     customPayload: null,
                     forwardTonAmount: 0,
                     forwardPayload: jettonEmptyForwardPayload(),
@@ -130,6 +135,7 @@ fun onInternalMessage(in: InMessage) {
             var storage = lazy VestingStorage.load();
             val cfg = storage.config.load();
             assert (in.senderAddress == cfg.admin) throw Errors.NotOwner;
+            assert (!storage.revoked) throw Errors.InvalidOp;
 
             val vested = calculateVestedAmount(
                 cfg.totalAmount,
@@ -141,6 +147,7 @@ fun onInternalMessage(in: InMessage) {
             val toAdmin = cfg.totalAmount - vested;
 
             storage.claimedAmount = cfg.totalAmount;
+            storage.revoked = true;
             storage.save();
 
             val ownWallet = ownJettonWalletAddress(cfg.minterAddress);
@@ -154,7 +161,7 @@ fun onInternalMessage(in: InMessage) {
                         queryId: msg.queryId,
                         jettonAmount: toBeneficiary,
                         transferRecipient: cfg.beneficiary,
-                        sendExcessesTo: cfg.beneficiary,
+                        sendExcessesTo: contract.getAddress(),
                         customPayload: null,
                         forwardTonAmount: 0,
                         forwardPayload: jettonEmptyForwardPayload(),
@@ -172,7 +179,7 @@ fun onInternalMessage(in: InMessage) {
                         queryId: msg.queryId,
                         jettonAmount: toAdmin,
                         transferRecipient: cfg.admin,
-                        sendExcessesTo: cfg.admin,
+                        sendExcessesTo: contract.getAddress(),
                         customPayload: null,
                         forwardTonAmount: 0,
                         forwardPayload: jettonEmptyForwardPayload(),

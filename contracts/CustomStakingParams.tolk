@@ -183,15 +183,30 @@ fun onBouncedMessage(in: InMessageBounced) {
     if (op != 0x0f8a7ea5) {
         return;
     }
-    in.bouncedBody.loadUint(64);
+    val stakeId = in.bouncedBody.loadUint(64);
     val refundedAmount = in.bouncedBody.loadCoins();
 
     var storage = lazy CustomStakingStorage.load();
-    if (storage.rewardPool >= refundedAmount) {
-        storage.rewardPool -= refundedAmount;
-    } else if (storage.totalStaked >= refundedAmount) {
-        storage.totalStaked -= refundedAmount;
+    val stakeEntry = storage.stakes.get(stakeId);
+    if (!stakeEntry.isFound) {
+        return;
     }
+    var stake = stakeEntry.loadValue().load();
+
+    if (!stake.active) {
+        // Bounced unstake: restore the stake and its accounting.
+        stake.active = true;
+        storage.totalStaked += stake.stakedAmount;
+        val rewardPay = refundedAmount > stake.stakedAmount ? refundedAmount - stake.stakedAmount : 0;
+        storage.rewardPool += rewardPay;
+    } else {
+        // Bounced claim: restore the reward pool conservatively. rewardDebt is
+        // intentionally left unchanged: the bonus-APR scaling (basePending vs
+        // rewardPay) makes exact recovery impossible here, and over-restoring
+        // rewardDebt would leak rewards.
+        storage.rewardPool += refundedAmount;
+    }
+    storage.stakes.set(stakeId, stake.toCell());
     storage.save();
 }
 
@@ -276,10 +291,10 @@ fun onInternalMessage(in: InMessage) {
                 dest: customStakingOwnJettonWallet(config.minterAddress),
                 value: CUSTOM_STAKE_TRANSFER_TON_VALUE,
                 body: AskToTransfer {
-                    queryId: msg.queryId,
+                    queryId: msg.stakeId,
                     jettonAmount: totalPayout,
                     transferRecipient: stake.owner,
-                    sendExcessesTo: in.senderAddress,
+                    sendExcessesTo: contract.getAddress(),
                     customPayload: null,
                     forwardTonAmount: 0,
                     forwardPayload: jettonEmptyForwardPayload(),
@@ -320,10 +335,10 @@ fun onInternalMessage(in: InMessage) {
                 dest: customStakingOwnJettonWallet(config.minterAddress),
                 value: CUSTOM_STAKE_TRANSFER_TON_VALUE,
                 body: AskToTransfer {
-                    queryId: msg.queryId,
+                    queryId: msg.stakeId,
                     jettonAmount: rewardPay,
                     transferRecipient: stake.owner,
-                    sendExcessesTo: in.senderAddress,
+                    sendExcessesTo: contract.getAddress(),
                     customPayload: null,
                     forwardTonAmount: 0,
                     forwardPayload: jettonEmptyForwardPayload(),

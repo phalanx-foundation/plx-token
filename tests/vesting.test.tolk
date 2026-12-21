@@ -46,6 +46,7 @@ fun setupVesting(): (JettonMinter, TeamVesting, Treasury, Treasury) {
     val vesting = TeamVesting.fromStorage({
         config: vestingConfig.toCell(),
         claimedAmount: 0,
+        revoked: false,
     });
 
     // Deploy vesting (fund with extra TON for claim gas)
@@ -237,6 +238,46 @@ get fun `test vesting: non-admin cannot revoke`() {
         from: beneficiary.address,
         to: vesting.address,
         exitCode: Errors.NotOwner,
+    });
+}
+
+get fun `test vesting: claim after revoke is blocked`() {
+    val (_, vesting, deployer, beneficiary) = setupVesting();
+    testing.setNow(START_TIME + SIX_MONTHS_SECONDS / 4);
+
+    vesting.sendRevokeVesting(deployer.address, 0, { bounce: false, value: ton("0.4") });
+
+    // Advance well past full vesting: without the revoked guard, this would
+    // release the revoked (unvested) portion to the beneficiary.
+    testing.setNow(START_TIME + SIX_MONTHS_SECONDS);
+
+    val res = vesting.sendClaimVested(
+        beneficiary.address,
+        1,
+        { bounce: false, value: ton("0.3") },
+    );
+    expect(res).toHaveFailedTx<ClaimVested>({
+        from: beneficiary.address,
+        to: vesting.address,
+        exitCode: Errors.InvalidOp,
+    });
+}
+
+get fun `test vesting: revoke twice is blocked`() {
+    val (_, vesting, deployer, _) = setupVesting();
+    testing.setNow(START_TIME + SIX_MONTHS_SECONDS / 4);
+
+    vesting.sendRevokeVesting(deployer.address, 0, { bounce: false, value: ton("0.4") });
+
+    val res = vesting.sendRevokeVesting(
+        deployer.address,
+        1,
+        { bounce: false, value: ton("0.4") },
+    );
+    expect(res).toHaveFailedTx<RevokeVesting>({
+        from: deployer.address,
+        to: vesting.address,
+        exitCode: Errors.InvalidOp,
     });
 }
 

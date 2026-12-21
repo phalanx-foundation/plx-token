@@ -299,7 +299,7 @@ fun onInternalMessage(in: InMessage) {
                     queryId: msg.queryId,
                     jettonAmount: msg.amount,
                     transferRecipient: in.senderAddress,
-                    sendExcessesTo: in.senderAddress,
+                    sendExcessesTo: contract.getAddress(),
                     customPayload: null,
                     forwardTonAmount: 0,
                     forwardPayload: jettonEmptyForwardPayload(),

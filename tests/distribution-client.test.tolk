@@ -57,6 +57,7 @@ get fun `test distribution: vesting bucket funds the vesting contract`() {
     val vesting = TeamVesting.fromStorage({
         config: vestingConfig.toCell(),
         claimedAmount: 0,
+        revoked: false,
     });
     val vDeploy = vesting.sendDeploy(deployer.address, { value: ton("5") });
     expect(vDeploy).toHaveSuccessfulDeploy({ to: vesting.address });

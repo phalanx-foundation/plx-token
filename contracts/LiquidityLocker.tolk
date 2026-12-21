@@ -165,7 +165,7 @@ fun onInternalMessage(in: InMessage) {
                     queryId: msg.queryId,
                     jettonAmount: record.lpAmount,
                     transferRecipient: record.owner,
-                    sendExcessesTo: in.senderAddress,
+                    sendExcessesTo: contract.getAddress(),
                     customPayload: null,
                     forwardTonAmount: 0,
                     forwardPayload: jettonEmptyForwardPayload(),

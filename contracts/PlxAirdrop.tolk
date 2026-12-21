@@ -112,8 +112,23 @@ fun addressToClaimKey(addr: address): uint256 {
     return beginCell().storeAddress(addr).endCell().hash();
 }
 
-fun onBouncedMessage(_in: InMessageBounced) {
-    // No state to restore on bounced jetton transfers
+fun onBouncedMessage(in: InMessageBounced) {
+    in.bouncedBody.skipBouncedPrefix();
+    if (in.bouncedBody.remainingBitsCount() < 32) {
+        return;
+    }
+    val op = in.bouncedBody.loadUint(32);
+    if (op != 0x0f8a7ea5) {
+        return;
+    }
+    in.bouncedBody.loadUint(64); // queryId
+    in.bouncedBody.loadCoins(); // jettonAmount
+    val claimant = in.bouncedBody.loadAddress();
+
+    // The transfer did not complete: clear the claim so the claimant can retry.
+    var storage = lazy AirdropStorage.load();
+    storage.claimedMap.delete(addressToClaimKey(claimant));
+    storage.save();
 }
 
 fun onInternalMessage(in: InMessage) {
@@ -156,7 +171,7 @@ fun onInternalMessage(in: InMessage) {
                     queryId: msg.queryId,
                     jettonAmount: msg.amount,
                     transferRecipient: claimant,
-                    sendExcessesTo: claimant,
+                    sendExcessesTo: contract.getAddress(),
                     customPayload: null,
                     forwardTonAmount: 0,
                     forwardPayload: jettonEmptyForwardPayload(),
@@ -188,7 +203,7 @@ fun onInternalMessage(in: InMessage) {
                     queryId: msg.queryId,
                     jettonAmount: msg.amount,
                     transferRecipient: storage.admin,
-                    sendExcessesTo: storage.admin,
+                    sendExcessesTo: contract.getAddress(),
                     customPayload: null,
                     forwardTonAmount: 0,
                     forwardPayload: jettonEmptyForwardPayload(),

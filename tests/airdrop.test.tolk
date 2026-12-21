@@ -122,6 +122,37 @@ get fun `test airdrop: valid claim with single-leaf tree succeeds`() {
     expect(airdrop.isClaimed(claimant.address)).toEqual(true);
 }
 
+get fun `test airdrop: bounced claim can be retried`() {
+    val claimant = testing.treasury("airdrop-claimant-bounce");
+    val root = buildSingleLeafRoot(claimant.address, AIRDROP_AMOUNT);
+    val (minter, airdrop, _, _) = setupAirdrop(root);
+
+    val claimMsg = createMessage({
+        bounce: false,
+        value: ton("0.3"),
+        dest: airdrop.address,
+        body: Claim { queryId: 0, amount: AIRDROP_AMOUNT, proof: emptyProof() },
+    });
+    val res = testing.processSingleTraceStep(claimant.address, claimMsg);
+    expect(airdrop.isClaimed(claimant.address)).toEqual(true);
+
+    // Simulate the jetton transfer bouncing back to the airdrop contract.
+    val outMsg = res.outMessages.at<AskToTransfer>(0);
+    val outBody = outMsg.loadBody();
+    val bouncedBody = beginCell().storeUint(0xffffffff, 32).storeSlice(outBody.toCell().beginParse()).endCell();
+    val airdropWallet = userWallet(minter, airdrop.address);
+    val bouncedMsg = createMessage({
+        bounce: false,
+        value: ton("0.95"),
+        dest: airdrop.address,
+        body: bouncedBody,
+    }).bounced();
+    testing.processSingleTraceStep(airdropWallet.address, bouncedMsg);
+
+    // The claim must be cleared so the claimant can retry.
+    expect(airdrop.isClaimed(claimant.address)).toEqual(false);
+}
+
 get fun `test airdrop: duplicate claim is rejected`() {
     val claimant = testing.treasury("airdrop-claimant2");
     val root = buildSingleLeafRoot(claimant.address, AIRDROP_AMOUNT);

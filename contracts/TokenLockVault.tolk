@@ -149,15 +149,22 @@ fun onBouncedMessage(in: InMessageBounced) {
     if (op != 0x0f8a7ea5) {
         return;
     }
-    in.bouncedBody.loadUint(64);
+    val positionId = in.bouncedBody.loadUint(64);
     val refundedAmount = in.bouncedBody.loadCoins();
 
     var storage = lazy LockVaultStorage.load();
-    if (storage.rewardPool >= refundedAmount) {
-        storage.rewardPool -= refundedAmount;
-    } else if (storage.totalLocked >= refundedAmount) {
-        storage.totalLocked -= refundedAmount;
+    val positionEntry = storage.positions.get(positionId);
+    if (!positionEntry.isFound) {
+        return;
     }
+    var position = positionEntry.loadValue().load();
+
+    // Bounced release: restore the position and its accounting.
+    position.released = false;
+    storage.totalLocked += position.amount;
+    val bonusPay = refundedAmount > position.amount ? refundedAmount - position.amount : 0;
+    storage.rewardPool += bonusPay;
+    storage.positions.set(positionId, position.toCell());
     storage.save();
 }
 
@@ -245,10 +252,10 @@ fun onInternalMessage(in: InMessage) {
                 dest: ownJettonWallet(config.minterAddress),
                 value: LOCK_TRANSFER_VALUE,
                 body: AskToTransfer {
-                    queryId: msg.queryId,
+                    queryId: msg.positionId,
                     jettonAmount: totalPayout,
                     transferRecipient: position.owner,
-                    sendExcessesTo: in.senderAddress,
+                    sendExcessesTo: contract.getAddress(),
                     customPayload: null,
                     forwardTonAmount: 0,
                     forwardPayload: jettonEmptyForwardPayload(),
